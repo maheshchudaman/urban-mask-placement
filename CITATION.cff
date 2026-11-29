@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or evidence, cite the archived release."
+title: "Equal Area Mask Placement in Urban Image Inpainting"
+type: software
+version: 0.2.0
+authors:
+  - family-names: Patil
+    given-names: Mahesh Chudaman
+  - family-names: Tiwari
+    given-names: Vikas
+abstract: "Experiment code, mask coordinates, per-image reconstruction errors and verification scripts for a fixed-area mask-placement study using LaMa and MI-GAN on ADE20K."
+keywords:
+  - image inpainting
+  - mask placement
+  - reproducibility
+  - ADE20K

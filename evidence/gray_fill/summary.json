@@ -1,0 +1,121 @@
+{
+  "seed": 20261129,
+  "scenes": [
+    "alley",
+    "apartment_building_outdoor",
+    "building_facade",
+    "highway",
+    "parking_lot",
+    "plaza",
+    "roundabout",
+    "skyscraper",
+    "street"
+  ],
+  "candidate_images": 312,
+  "eligible_images": 272,
+  "evaluated_images": 16,
+  "total_inferences": 64,
+  "size": 256,
+  "mask_side": 96,
+  "coverage": 0.140625,
+  "fill": 127,
+  "onnxruntime": "1.31.1",
+  "numpy": "2.3.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "models": {
+    "LaMa": [
+      "inpainting_lama_2025jan.onnx",
+      "7df918ac3921d3daf0aae1d219776cf0dc4e4935f035af81841b40adcf74fdf2"
+    ],
+    "MI-GAN": [
+      "migan_pipeline_v2.onnx",
+      "6f1f3530a1a2324b19752018ce756088b07973cda8d7d890034ace5c8a48c40b"
+    ]
+  },
+  "results": {
+    "LaMa": {
+      "transition_rate": {
+        "low": 0.00016318537859007833,
+        "high": 0.0906182182003798,
+        "delta": 0.09045503282178971,
+        "ci95": [
+          0.06819003433191358,
+          0.11606318777161101
+        ],
+        "fraction_higher": 1.0
+      },
+      "boundary_mae": {
+        "low": 0.2093679392710328,
+        "high": 0.20037087704986334,
+        "delta": -0.008997062221169472,
+        "ci95": [
+          -0.03992119689937681,
+          0.018674353626556686
+        ],
+        "fraction_higher": 0.5
+      },
+      "interior_mae": {
+        "low": 0.20355977257713675,
+        "high": 0.1843696953728795,
+        "delta": -0.01919007720425725,
+        "ci95": [
+          -0.051335704419761895,
+          0.009101897664368135
+        ],
+        "fraction_higher": 0.375
+      },
+      "hole_mae": {
+        "low": 0.2053344901651144,
+        "high": 0.18925894750282168,
+        "delta": -0.01607554266229272,
+        "ci95": [
+          -0.046700443874578924,
+          0.009610369196161627
+        ],
+        "fraction_higher": 0.5
+      }
+    },
+    "MI-GAN": {
+      "transition_rate": {
+        "low": 0.00016318537859007833,
+        "high": 0.0906182182003798,
+        "delta": 0.09045503282178971,
+        "ci95": [
+          0.06844954260664919,
+          0.11668255224548887
+        ],
+        "fraction_higher": 1.0
+      },
+      "boundary_mae": {
+        "low": 0.1676462828181684,
+        "high": 0.16155042732134461,
+        "delta": -0.006095855496823788,
+        "ci95": [
+          -0.031957123219035564,
+          0.016819301701616465
+        ],
+        "fraction_higher": 0.5625
+      },
+      "interior_mae": {
+        "low": 0.18019405379891396,
+        "high": 0.1802206840366125,
+        "delta": 2.6630237698554993e-05,
+        "ci95": [
+          -0.03793389647034928,
+          0.03659305091714486
+        ],
+        "fraction_higher": 0.5
+      },
+      "hole_mae": {
+        "low": 0.17636001552455127,
+        "high": 0.17451589088886976,
+        "delta": -0.00184412463568151,
+        "ci95": [
+          -0.034531399939442056,
+          0.029095084220170972
+        ],
+        "fraction_higher": 0.5
+      }
+    }
+  }
+}
