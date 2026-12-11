@@ -1,0 +1,2150 @@
+{
+  "units": "MAE points on 0\u2013100 scale; seam jump on raw 0\u2013255 scale",
+  "bootstrap": "10,000 draws. ADE20K by image; CamVid within fixed sequences.",
+  "main": {
+    "ADE20K": {
+      "pairs": 272,
+      "pipelines": {
+        "LaMa-archived": {
+          "boundary_mae": {
+            "low_mean": 32.604532720356744,
+            "high_mean": 30.368585407953052,
+            "pooled_mean": 31.486559064154896,
+            "high_minus_low": -2.2359473124036895,
+            "ci95": [
+              -3.61446603153394,
+              -0.8915740088217292
+            ],
+            "pct_higher": 43.75
+          },
+          "interior_mae": {
+            "low_mean": 30.721822865855167,
+            "high_mean": 27.980973908458562,
+            "pooled_mean": 29.351398387156863,
+            "high_minus_low": -2.7408489573966053,
+            "ci95": [
+              -4.320263672236572,
+              -1.1920514397377917
+            ],
+            "pct_higher": 40.07352941176471
+          },
+          "hole_mae": {
+            "low_mean": 31.297095437698506,
+            "high_mean": 28.710522015085992,
+            "pooled_mean": 30.00380872639225,
+            "high_minus_low": -2.586573422612513,
+            "ci95": [
+              -4.029032813302953,
+              -1.1721244849511152
+            ],
+            "pct_higher": 41.17647058823529
+          }
+        },
+        "LaMa-Zoo": {
+          "boundary_mae": {
+            "low_mean": 5.190678255166858,
+            "high_mean": 7.595136336064623,
+            "pooled_mean": 6.392907295615741,
+            "high_minus_low": 2.404458080897765,
+            "ci95": [
+              2.0597906826450902,
+              2.7355098244152027
+            ],
+            "pct_higher": 81.61764705882352
+          },
+          "interior_mae": {
+            "low_mean": 9.633142136119526,
+            "high_mean": 12.390886033501696,
+            "pooled_mean": 11.01201408481061,
+            "high_minus_low": 2.75774389738217,
+            "ci95": [
+              2.0439811464851063,
+              3.455324876430335
+            ],
+            "pct_higher": 68.01470588235294
+          },
+          "hole_mae": {
+            "low_mean": 8.275722785893937,
+            "high_mean": 10.92551832073642,
+            "pooled_mean": 9.600620553315178,
+            "high_minus_low": 2.6497955348424833,
+            "ci95": [
+              2.0900258735020865,
+              3.2020770223222343
+            ],
+            "pct_higher": 72.79411764705883
+          },
+          "seam_jump_255": {
+            "low_mean": 6.550787627696991,
+            "high_mean": 9.301662078675102,
+            "pooled_mean": 7.926224853186047,
+            "high_minus_low": 2.750874450978111,
+            "ci95": [
+              2.2895279572728806,
+              3.211300202196135
+            ],
+            "pct_higher": 80.51470588235294
+          }
+        },
+        "MI-GAN-zero-blend": {
+          "boundary_mae": {
+            "low_mean": 24.439204943037648,
+            "high_mean": 23.082697240854888,
+            "pooled_mean": 23.760951091946268,
+            "high_minus_low": -1.3565077021827592,
+            "ci95": [
+              -2.452324564287932,
+              -0.3328339234747761
+            ],
+            "pct_higher": 43.75
+          },
+          "interior_mae": {
+            "low_mean": 23.095848896157214,
+            "high_mean": 21.310598868876696,
+            "pooled_mean": 22.203223882516955,
+            "high_minus_low": -1.78525002728052,
+            "ci95": [
+              -3.068853049087064,
+              -0.5657273224856278
+            ],
+            "pct_higher": 45.588235294117645
+          },
+          "hole_mae": {
+            "low_mean": 23.506318912019623,
+            "high_mean": 21.852073766400707,
+            "pooled_mean": 22.679196339210165,
+            "high_minus_low": -1.6542451456189156,
+            "ci95": [
+              -2.823295138899566,
+              -0.5569826534894463
+            ],
+            "pct_higher": 45.955882352941174
+          },
+          "seam_jump_255": {
+            "low_mean": 99.49639035673702,
+            "high_mean": 92.65959466204924,
+            "pooled_mean": 96.07799250939314,
+            "high_minus_low": -6.836795694687787,
+            "ci95": [
+              -10.705440174832063,
+              -3.086893874757432
+            ],
+            "pct_higher": 43.38235294117647
+          }
+        },
+        "MI-GAN-zero-hard": {
+          "boundary_mae": {
+            "low_mean": 20.533631251686636,
+            "high_mean": 19.54950089292491,
+            "pooled_mean": 20.041566072305773,
+            "high_minus_low": -0.9841303587617243,
+            "ci95": [
+              -1.948766018031165,
+              -0.07873135557233882
+            ],
+            "pct_higher": 47.05882352941176
+          },
+          "interior_mae": {
+            "low_mean": 23.095848896157214,
+            "high_mean": 21.310598868876696,
+            "pooled_mean": 22.203223882516955,
+            "high_minus_low": -1.78525002728052,
+            "ci95": [
+              -3.068853049087064,
+              -0.5657273224856278
+            ],
+            "pct_higher": 45.588235294117645
+          },
+          "hole_mae": {
+            "low_mean": 22.312949243111206,
+            "high_mean": 20.77248594723642,
+            "pooled_mean": 21.542717595173812,
+            "high_minus_low": -1.5404632958747886,
+            "ci95": [
+              -2.683358515838764,
+              -0.467750243842602
+            ],
+            "pct_higher": 46.69117647058824
+          },
+          "seam_jump_255": {
+            "low_mean": 53.93977874517441,
+            "high_mean": 49.7226052179056,
+            "pooled_mean": 51.83119198154,
+            "high_minus_low": -4.217173527268803,
+            "ci95": [
+              -6.527561750306803,
+              -1.9633628044058296
+            ],
+            "pct_higher": 44.85294117647059
+          }
+        }
+      },
+      "model_ordering": {
+        "archived": {
+          "boundary_mae": {
+            "gap_low": 8.165327777319094,
+            "gap_high": 7.285888167098165,
+            "gap_pooled": 7.725607972208629,
+            "gap_pooled_ci95": [
+              7.310753235566047,
+              8.157172551556654
+            ],
+            "attainable": [
+              5.509745614493594,
+              9.941470329923664
+            ],
+            "flips": 12,
+            "flip_pct": 4.411764705882353,
+            "flip_pct_ci95": [
+              2.2058823529411766,
+              6.985294117647059
+            ],
+            "lama_wins_by_mask": 16,
+            "migan_wins_by_mask": 528,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 7,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "interior_mae": {
+            "gap_low": 7.625973969697952,
+            "gap_high": 6.670375039581867,
+            "gap_pooled": 7.148174504639909,
+            "gap_pooled_ci95": [
+              6.480742262381896,
+              7.827171207275516
+            ],
+            "attainable": [
+              3.5611044560723446,
+              10.735244553207474
+            ],
+            "flips": 60,
+            "flip_pct": 22.058823529411764,
+            "flip_pct_ci95": [
+              17.279411764705884,
+              27.205882352941178
+            ],
+            "lama_wins_by_mask": 74,
+            "migan_wins_by_mask": 470,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 40,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "hole_mae": {
+            "gap_low": 7.79077652567888,
+            "gap_high": 6.858448248685283,
+            "gap_pooled": 7.324612387182082,
+            "gap_pooled_ci95": [
+              6.752002382829018,
+              7.908469751915511
+            ],
+            "attainable": [
+              4.336121390738032,
+              10.313103383626132
+            ],
+            "flips": 38,
+            "flip_pct": 13.970588235294118,
+            "flip_pct_ci95": [
+              9.926470588235293,
+              18.38235294117647
+            ],
+            "lama_wins_by_mask": 50,
+            "migan_wins_by_mask": 494,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 21,
+            "fixed_cohort_winner": "MI-GAN"
+          }
+        },
+        "corrected_with_native_migan_blend": {
+          "boundary_mae": {
+            "gap_low": -19.24852668787079,
+            "gap_high": -15.487560904790264,
+            "gap_pooled": -17.368043796330525,
+            "gap_pooled_ci95": [
+              -17.98861730226824,
+              -16.743527174735124
+            ],
+            "attainable": [
+              -21.011832732063553,
+              -13.724254860597497
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 544,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -13.46270676003769,
+            "gap_high": -8.919712835375,
+            "gap_pooled": -11.191209797706346,
+            "gap_pooled_ci95": [
+              -11.955246322331197,
+              -10.455285445145016
+            ],
+            "attainable": [
+              -15.317063763573328,
+              -7.065355831839363
+            ],
+            "flips": 8,
+            "flip_pct": 2.941176470588235,
+            "flip_pct_ci95": [
+              1.1029411764705883,
+              5.147058823529412
+            ],
+            "lama_wins_by_mask": 536,
+            "migan_wins_by_mask": 8,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 4,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -15.230596126125688,
+            "gap_high": -10.926555445664288,
+            "gap_pooled": -13.078575785894987,
+            "gap_pooled_ci95": [
+              -13.773863494078636,
+              -12.405340555650422
+            ],
+            "attainable": [
+              -16.847058901604374,
+              -9.3100926701856
+            ],
+            "flips": 1,
+            "flip_pct": 0.3676470588235294,
+            "flip_pct_ci95": [
+              0.0,
+              1.1029411764705883
+            ],
+            "lama_wins_by_mask": 543,
+            "migan_wins_by_mask": 1,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 1,
+            "fixed_cohort_winner": "LaMa"
+          }
+        },
+        "corrected_with_migan_hard_composite": {
+          "boundary_mae": {
+            "gap_low": -15.342952996519777,
+            "gap_high": -11.954364556860288,
+            "gap_pooled": -13.648658776690032,
+            "gap_pooled_ci95": [
+              -14.207849797907436,
+              -13.091306012099855
+            ],
+            "attainable": [
+              -16.898733783198303,
+              -10.398583770181764
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 544,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -13.46270676003769,
+            "gap_high": -8.919712835375,
+            "gap_pooled": -11.191209797706346,
+            "gap_pooled_ci95": [
+              -11.955246322331197,
+              -10.455285445145016
+            ],
+            "attainable": [
+              -15.317063763573328,
+              -7.065355831839363
+            ],
+            "flips": 8,
+            "flip_pct": 2.941176470588235,
+            "flip_pct_ci95": [
+              1.1029411764705883,
+              5.147058823529412
+            ],
+            "lama_wins_by_mask": 536,
+            "migan_wins_by_mask": 8,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 4,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -14.03722645721727,
+            "gap_high": -9.846967626499998,
+            "gap_pooled": -11.942097041858634,
+            "gap_pooled_ci95": [
+              -12.622502793682917,
+              -11.287878295616418
+            ],
+            "attainable": [
+              -15.608947273165754,
+              -8.275246810551513
+            ],
+            "flips": 1,
+            "flip_pct": 0.3676470588235294,
+            "flip_pct_ci95": [
+              0.0,
+              1.1029411764705883
+            ],
+            "lama_wins_by_mask": 543,
+            "migan_wins_by_mask": 1,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 1,
+            "fixed_cohort_winner": "LaMa"
+          }
+        }
+      },
+      "pipeline_effect_on_placement_contrast": {
+        "LaMa-Zoo": {
+          "mean_difference_of_paired_changes": 4.640405393301455,
+          "ci95": [
+            3.2660190640008833,
+            6.044878235150142
+          ]
+        },
+        "MI-GAN-zero-hard": {
+          "mean_difference_of_paired_changes": 0.37237734342103496,
+          "ci95": [
+            0.2130026014535414,
+            0.5339082867345388
+          ]
+        }
+      },
+      "hard_composite_effect": {
+        "boundary_mae": -3.719385019640493,
+        "interior_mae": 0.0,
+        "hole_mae": -1.1364787440363537,
+        "seam_jump_255": -44.246800527853125
+      },
+      "lama_placement_direction_flips": 149,
+      "lama_placement_delta_change": 4.640405393301455
+    },
+    "ADE20K-primary": {
+      "pairs": 128,
+      "pipelines": {
+        "LaMa-archived": {
+          "boundary_mae": {
+            "low_mean": 31.737441968289204,
+            "high_mean": 29.953474219655618,
+            "pooled_mean": 30.84545809397241,
+            "high_minus_low": -1.7839677486335859,
+            "ci95": [
+              -3.8637314555671765,
+              0.24795292250928327
+            ],
+            "pct_higher": 47.65625
+          },
+          "interior_mae": {
+            "low_mean": 29.627814592095092,
+            "high_mean": 27.982079499633983,
+            "pooled_mean": 28.804947045864537,
+            "high_minus_low": -1.6457350924611092,
+            "ci95": [
+              -4.014778084965656,
+              0.7110561146691903
+            ],
+            "pct_higher": 46.875
+          },
+          "hole_mae": {
+            "low_mean": 30.27242320822552,
+            "high_mean": 28.58445038436912,
+            "pooled_mean": 29.42843679629732,
+            "high_minus_low": -1.6879728238563985,
+            "ci95": [
+              -3.813216983253369,
+              0.43912756955251087
+            ],
+            "pct_higher": 46.09375
+          }
+        },
+        "LaMa-Zoo": {
+          "boundary_mae": {
+            "low_mean": 5.008482794801239,
+            "high_mean": 7.432464267913019,
+            "pooled_mean": 6.220473531357129,
+            "high_minus_low": 2.4239814731117804,
+            "ci95": [
+              1.9738435528779519,
+              2.87780386812301
+            ],
+            "pct_higher": 82.8125
+          },
+          "interior_mae": {
+            "low_mean": 9.788634795404505,
+            "high_mean": 12.545402617251966,
+            "pooled_mean": 11.167018706328236,
+            "high_minus_low": 2.756767821847461,
+            "ci95": [
+              1.6681654127387446,
+              3.87723302712402
+            ],
+            "pct_higher": 66.40625
+          },
+          "hole_mae": {
+            "low_mean": 8.32803294324549,
+            "high_mean": 10.983116109855473,
+            "pooled_mean": 9.655574526550481,
+            "high_minus_low": 2.655083166609984,
+            "ci95": [
+              1.8075910798506811,
+              3.5201626526759355
+            ],
+            "pct_higher": 72.65625
+          },
+          "seam_jump_255": {
+            "low_mean": 6.425774461589754,
+            "high_mean": 9.390909807756543,
+            "pooled_mean": 7.908342134673148,
+            "high_minus_low": 2.9651353461667895,
+            "ci95": [
+              2.256721862964332,
+              3.668883038428612
+            ],
+            "pct_higher": 78.90625
+          }
+        },
+        "MI-GAN-zero-blend": {
+          "boundary_mae": {
+            "low_mean": 24.155515761231072,
+            "high_mean": 22.802092757774517,
+            "pooled_mean": 23.478804259502795,
+            "high_minus_low": -1.3534230034565553,
+            "ci95": [
+              -3.049524088128237,
+              0.273004004338872
+            ],
+            "pct_higher": 46.875
+          },
+          "interior_mae": {
+            "low_mean": 22.760003752773628,
+            "high_mean": 21.18946333648637,
+            "pooled_mean": 21.97473354463,
+            "high_minus_low": -1.5705404162872583,
+            "ci95": [
+              -3.5049057292053476,
+              0.2784700608754065
+            ],
+            "pct_higher": 48.4375
+          },
+          "hole_mae": {
+            "low_mean": 23.186410433845595,
+            "high_mean": 21.682211675215513,
+            "pooled_mean": 22.434311054530554,
+            "high_minus_low": -1.504198758630082,
+            "ci95": [
+              -3.2477165457385127,
+              0.1628609550243704
+            ],
+            "pct_higher": 46.875
+          },
+          "seam_jump_255": {
+            "low_mean": 96.76725241541862,
+            "high_mean": 91.53063973784447,
+            "pooled_mean": 94.14894607663155,
+            "high_minus_low": -5.236612677574158,
+            "ci95": [
+              -11.128219867497682,
+              0.5157521910965427
+            ],
+            "pct_higher": 48.4375
+          }
+        },
+        "MI-GAN-zero-hard": {
+          "boundary_mae": {
+            "low_mean": 20.369386696256697,
+            "high_mean": 19.367177732056007,
+            "pooled_mean": 19.868282214156352,
+            "high_minus_low": -1.0022089642006904,
+            "ci95": [
+              -2.5118883077811915,
+              0.4415649543807366
+            ],
+            "pct_higher": 49.21875
+          },
+          "interior_mae": {
+            "low_mean": 22.760003752773628,
+            "high_mean": 21.18946333648637,
+            "pooled_mean": 21.97473354463,
+            "high_minus_low": -1.5705404162872583,
+            "ci95": [
+              -3.5049057292053476,
+              0.2784700608754065
+            ],
+            "pct_higher": 48.4375
+          },
+          "hole_mae": {
+            "low_mean": 22.029537594062276,
+            "high_mean": 20.632654038490728,
+            "pooled_mean": 21.331095816276502,
+            "high_minus_low": -1.3968835555715486,
+            "ci95": [
+              -3.0921541507996153,
+              0.21838772401679157
+            ],
+            "pct_higher": 48.4375
+          },
+          "seam_jump_255": {
+            "low_mean": 52.589084312319756,
+            "high_mean": 49.28630921244621,
+            "pooled_mean": 50.937696762382984,
+            "high_minus_low": -3.302775099873543,
+            "ci95": [
+              -7.002628457918763,
+              0.262280873581765
+            ],
+            "pct_higher": 50.78125
+          }
+        }
+      },
+      "model_ordering": {
+        "archived": {
+          "boundary_mae": {
+            "gap_low": 7.581926207058132,
+            "gap_high": 7.151381461881101,
+            "gap_pooled": 7.366653834469616,
+            "gap_pooled_ci95": [
+              6.735628999595065,
+              8.002042778825853
+            ],
+            "attainable": [
+              5.2722920721862465,
+              9.461015596752986
+            ],
+            "flips": 6,
+            "flip_pct": 4.6875,
+            "flip_pct_ci95": [
+              1.5625,
+              8.59375
+            ],
+            "lama_wins_by_mask": 10,
+            "migan_wins_by_mask": 246,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 3,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "interior_mae": {
+            "gap_low": 6.867810839321464,
+            "gap_high": 6.792616163147613,
+            "gap_pooled": 6.830213501234539,
+            "gap_pooled_ci95": [
+              5.877264093214762,
+              7.826756878203014
+            ],
+            "attainable": [
+              3.191449277801439,
+              10.468977724667639
+            ],
+            "flips": 34,
+            "flip_pct": 26.5625,
+            "flip_pct_ci95": [
+              18.75,
+              34.375
+            ],
+            "lama_wins_by_mask": 40,
+            "migan_wins_by_mask": 216,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 24,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "hole_mae": {
+            "gap_low": 7.086012774379924,
+            "gap_high": 6.9022387091536075,
+            "gap_pooled": 6.994125741766766,
+            "gap_pooled_ci95": [
+              6.178965887811501,
+              7.844375959757599
+            ],
+            "attainable": [
+              3.9881461416371167,
+              10.000105341896415
+            ],
+            "flips": 20,
+            "flip_pct": 15.625,
+            "flip_pct_ci95": [
+              9.375,
+              21.875
+            ],
+            "lama_wins_by_mask": 28,
+            "migan_wins_by_mask": 228,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 10,
+            "fixed_cohort_winner": "MI-GAN"
+          }
+        },
+        "corrected_with_native_migan_blend": {
+          "boundary_mae": {
+            "gap_low": -19.147032966429833,
+            "gap_high": -15.369628489861498,
+            "gap_pooled": -17.258330728145665,
+            "gap_pooled_ci95": [
+              -18.200927171565127,
+              -16.350307782204254
+            ],
+            "attainable": [
+              -21.067089129792294,
+              -13.449572326499037
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 256,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -12.971368957369123,
+            "gap_high": -8.644060719234403,
+            "gap_pooled": -10.807714838301763,
+            "gap_pooled_ci95": [
+              -11.889070511751925,
+              -9.747342261562153
+            ],
+            "attainable": [
+              -15.0076464866288,
+              -6.607783189974725
+            ],
+            "flips": 6,
+            "flip_pct": 4.6875,
+            "flip_pct_ci95": [
+              1.5625,
+              8.59375
+            ],
+            "lama_wins_by_mask": 250,
+            "migan_wins_by_mask": 6,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 3,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -14.858377490600105,
+            "gap_high": -10.69909556536004,
+            "gap_pooled": -12.778736527980072,
+            "gap_pooled_ci95": [
+              -13.774201223168347,
+              -11.8192303091746
+            ],
+            "attainable": [
+              -16.56610190984793,
+              -8.991371146112215
+            ],
+            "flips": 1,
+            "flip_pct": 0.78125,
+            "flip_pct_ci95": [
+              0.0,
+              2.34375
+            ],
+            "lama_wins_by_mask": 255,
+            "migan_wins_by_mask": 1,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 1,
+            "fixed_cohort_winner": "LaMa"
+          }
+        },
+        "corrected_with_migan_hard_composite": {
+          "boundary_mae": {
+            "gap_low": -15.360903901455458,
+            "gap_high": -11.934713464142988,
+            "gap_pooled": -13.647808682799223,
+            "gap_pooled_ci95": [
+              -14.472841637916645,
+              -12.856254172556875
+            ],
+            "attainable": [
+              -17.063662422151538,
+              -10.231954943446908
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 256,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -12.971368957369123,
+            "gap_high": -8.644060719234403,
+            "gap_pooled": -10.807714838301763,
+            "gap_pooled_ci95": [
+              -11.889070511751925,
+              -9.747342261562153
+            ],
+            "attainable": [
+              -15.0076464866288,
+              -6.607783189974725
+            ],
+            "flips": 6,
+            "flip_pct": 4.6875,
+            "flip_pct_ci95": [
+              1.5625,
+              8.59375
+            ],
+            "lama_wins_by_mask": 250,
+            "migan_wins_by_mask": 6,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 3,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -13.701504650816787,
+            "gap_high": -9.649537928635255,
+            "gap_pooled": -11.67552128972602,
+            "gap_pooled_ci95": [
+              -12.635185787712544,
+              -10.74732580333148
+            ],
+            "attainable": [
+              -15.360052546020597,
+              -7.990990033431444
+            ],
+            "flips": 1,
+            "flip_pct": 0.78125,
+            "flip_pct_ci95": [
+              0.0,
+              2.34375
+            ],
+            "lama_wins_by_mask": 255,
+            "migan_wins_by_mask": 1,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 1,
+            "fixed_cohort_winner": "LaMa"
+          }
+        }
+      },
+      "pipeline_effect_on_placement_contrast": {
+        "LaMa-Zoo": {
+          "mean_difference_of_paired_changes": 4.207949221745366,
+          "ci95": [
+            2.1796947661096056,
+            6.2631607401999645
+          ]
+        },
+        "MI-GAN-zero-hard": {
+          "mean_difference_of_paired_changes": 0.3512140392558649,
+          "ci95": [
+            0.11996192421065643,
+            0.5861616175388917
+          ]
+        }
+      },
+      "hard_composite_effect": {
+        "boundary_mae": -3.6105220453464426,
+        "interior_mae": 0.0,
+        "hole_mae": -1.1032152382540517,
+        "seam_jump_255": -43.21124931424856
+      },
+      "lama_placement_direction_flips": 63,
+      "lama_placement_delta_change": 4.207949221745366
+    },
+    "ADE20K-holdout": {
+      "pairs": 144,
+      "pipelines": {
+        "LaMa-archived": {
+          "boundary_mae": {
+            "low_mean": 33.37528005552789,
+            "high_mean": 30.737573130884105,
+            "pooled_mean": 32.056426593206,
+            "high_minus_low": -2.6377069246437816,
+            "ci95": [
+              -4.4639462015281115,
+              -0.8530352267229736
+            ],
+            "pct_higher": 40.27777777777778
+          },
+          "interior_mae": {
+            "low_mean": 31.694274664753014,
+            "high_mean": 27.979991160747076,
+            "pooled_mean": 29.837132912750043,
+            "high_minus_low": -3.7142835040059357,
+            "ci95": [
+              -5.7767379587878365,
+              -1.6833786909571953
+            ],
+            "pct_higher": 34.02777777777778
+          },
+          "hole_mae": {
+            "low_mean": 32.20791519723005,
+            "high_mean": 28.822585686834323,
+            "pooled_mean": 30.515250442032187,
+            "high_minus_low": -3.3853295103957257,
+            "ci95": [
+              -5.291975861699838,
+              -1.5007730895498148
+            ],
+            "pct_higher": 36.80555555555556
+          }
+        },
+        "LaMa-Zoo": {
+          "boundary_mae": {
+            "low_mean": 5.352629775491853,
+            "high_mean": 7.739733729977161,
+            "pooled_mean": 6.5461817527345065,
+            "high_minus_low": 2.387103954485307,
+            "ci95": [
+              1.8962775502667581,
+              2.869392549651416
+            ],
+            "pct_higher": 80.55555555555556
+          },
+          "interior_mae": {
+            "low_mean": 9.494926438977322,
+            "high_mean": 12.25353795905701,
+            "pooled_mean": 10.874232199017165,
+            "high_minus_low": 2.758611520079689,
+            "ci95": [
+              1.8968150094022147,
+              3.62828724322349
+            ],
+            "pct_higher": 69.44444444444444
+          },
+          "hole_mae": {
+            "low_mean": 8.229224868248114,
+            "high_mean": 10.874320285963929,
+            "pooled_mean": 9.551772577106021,
+            "high_minus_low": 2.645095417715816,
+            "ci95": [
+              1.9528852062810782,
+              3.343514464569226
+            ],
+            "pct_higher": 72.91666666666666
+          },
+          "seam_jump_255": {
+            "low_mean": 6.661910442014535,
+            "high_mean": 9.222330763936043,
+            "pooled_mean": 7.942120602975288,
+            "high_minus_low": 2.5604203219215074,
+            "ci95": [
+              1.9611909989267589,
+              3.1439370648314555
+            ],
+            "pct_higher": 81.94444444444444
+          }
+        },
+        "MI-GAN-zero-blend": {
+          "boundary_mae": {
+            "low_mean": 24.69137310464349,
+            "high_mean": 23.33212344803744,
+            "pooled_mean": 24.011748276340462,
+            "high_minus_low": -1.3592496566060517,
+            "ci95": [
+              -2.7312167564458734,
+              -0.01915104544928606
+            ],
+            "pct_higher": 40.97222222222222
+          },
+          "interior_mae": {
+            "low_mean": 23.394377912498182,
+            "high_mean": 21.4182748976681,
+            "pooled_mean": 22.406326405083142,
+            "high_minus_low": -1.976103014830086,
+            "ci95": [
+              -3.648984504268608,
+              -0.36007503539117003
+            ],
+            "pct_higher": 43.05555555555556
+          },
+          "hole_mae": {
+            "low_mean": 23.790682003729874,
+            "high_mean": 22.00306229189866,
+            "pooled_mean": 22.896872147814268,
+            "high_minus_low": -1.787619711831212,
+            "ci95": [
+              -3.29254761351169,
+              -0.33524775838789844
+            ],
+            "pct_higher": 45.13888888888889
+          },
+          "seam_jump_255": {
+            "low_mean": 101.92229074902005,
+            "high_mean": 93.66311015023126,
+            "pooled_mean": 97.79270044962566,
+            "high_minus_low": -8.259180598788792,
+            "ci95": [
+              -13.303687851958804,
+              -3.3937852005163838
+            ],
+            "pct_higher": 38.88888888888889
+          }
+        },
+        "MI-GAN-zero-hard": {
+          "boundary_mae": {
+            "low_mean": 20.679626412068803,
+            "high_mean": 19.711565924808383,
+            "pooled_mean": 20.19559616843859,
+            "high_minus_low": -0.9680604872604212,
+            "ci95": [
+              -2.1982959015036205,
+              0.22392541312405614
+            ],
+            "pct_higher": 45.13888888888889
+          },
+          "interior_mae": {
+            "low_mean": 23.394377912498182,
+            "high_mean": 21.4182748976681,
+            "pooled_mean": 22.406326405083142,
+            "high_minus_low": -1.976103014830086,
+            "ci95": [
+              -3.648984504268608,
+              -0.36007503539117003
+            ],
+            "pct_higher": 43.05555555555556
+          },
+          "hole_mae": {
+            "low_mean": 22.564870708932478,
+            "high_mean": 20.896780977232588,
+            "pooled_mean": 21.730825843082535,
+            "high_minus_low": -1.6680897316998906,
+            "ci95": [
+              -3.1311387694182082,
+              -0.2593316483156135
+            ],
+            "pct_higher": 45.13888888888889
+          },
+          "seam_jump_255": {
+            "low_mean": 55.14039601882299,
+            "high_mean": 50.110423889425064,
+            "pooled_mean": 52.625409954124024,
+            "high_minus_low": -5.0299721293979225,
+            "ci95": [
+              -7.967304952939351,
+              -2.2385987410942723
+            ],
+            "pct_higher": 39.58333333333333
+          }
+        }
+      },
+      "model_ordering": {
+        "archived": {
+          "boundary_mae": {
+            "gap_low": 8.683906950884396,
+            "gap_high": 7.405449682846665,
+            "gap_pooled": 8.04467831686553,
+            "gap_pooled_ci95": [
+              7.470309054737704,
+              8.621135842986405
+            ],
+            "attainable": [
+              5.720815429877904,
+              10.368541203853157
+            ],
+            "flips": 6,
+            "flip_pct": 4.166666666666666,
+            "flip_pct_ci95": [
+              1.3888888888888888,
+              7.638888888888889
+            ],
+            "lama_wins_by_mask": 6,
+            "migan_wins_by_mask": 282,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 4,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "interior_mae": {
+            "gap_low": 8.299896752254831,
+            "gap_high": 6.561716263078981,
+            "gap_pooled": 7.430806507666906,
+            "gap_pooled_ci95": [
+              6.498623160684171,
+              8.35077904352349
+            ],
+            "attainable": [
+              3.8896868367575936,
+              10.971926178576219
+            ],
+            "flips": 26,
+            "flip_pct": 18.055555555555554,
+            "flip_pct_ci95": [
+              11.805555555555555,
+              24.305555555555557
+            ],
+            "lama_wins_by_mask": 34,
+            "migan_wins_by_mask": 254,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 16,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "hole_mae": {
+            "gap_low": 8.417233193500174,
+            "gap_high": 6.819523394935661,
+            "gap_pooled": 7.6183782942179175,
+            "gap_pooled_ci95": [
+              6.825846440236394,
+              8.403923250540782
+            ],
+            "attainable": [
+              4.645432723272178,
+              10.591323865163657
+            ],
+            "flips": 18,
+            "flip_pct": 12.5,
+            "flip_pct_ci95": [
+              7.638888888888889,
+              18.055555555555557
+            ],
+            "lama_wins_by_mask": 22,
+            "migan_wins_by_mask": 266,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 11,
+            "fixed_cohort_winner": "MI-GAN"
+          }
+        },
+        "corrected_with_native_migan_blend": {
+          "boundary_mae": {
+            "gap_low": -19.338743329151637,
+            "gap_high": -15.592389718060279,
+            "gap_pooled": -17.465566523605958,
+            "gap_pooled_ci95": [
+              -18.28661656015659,
+              -16.678193440630924
+            ],
+            "attainable": [
+              -20.962715934082453,
+              -13.968417113129464
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 288,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -13.899451473520863,
+            "gap_high": -9.164736938611087,
+            "gap_pooled": -11.532094206065974,
+            "gap_pooled_ci95": [
+              -12.59007360794284,
+              -10.55048673695031
+            ],
+            "attainable": [
+              -15.592101343079573,
+              -7.472087069052375
+            ],
+            "flips": 2,
+            "flip_pct": 1.3888888888888888,
+            "flip_pct_ci95": [
+              0.0,
+              3.4722222222222223
+            ],
+            "lama_wins_by_mask": 286,
+            "migan_wins_by_mask": 2,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 1,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -15.56145713548176,
+            "gap_high": -11.128742005934733,
+            "gap_pooled": -13.345099570708246,
+            "gap_pooled_ci95": [
+              -14.301694602391864,
+              -12.454843438536045
+            ],
+            "attainable": [
+              -17.096798449832324,
+              -9.593400691584167
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 288,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          }
+        },
+        "corrected_with_migan_hard_composite": {
+          "boundary_mae": {
+            "gap_low": -15.32699663657695,
+            "gap_high": -11.971832194831222,
+            "gap_pooled": -13.649414415704086,
+            "gap_pooled_ci95": [
+              -14.380193470836577,
+              -12.944414087715915
+            ],
+            "attainable": [
+              -16.752130548573202,
+              -10.54669828283497
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 288,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -13.899451473520863,
+            "gap_high": -9.164736938611087,
+            "gap_pooled": -11.532094206065974,
+            "gap_pooled_ci95": [
+              -12.59007360794284,
+              -10.55048673695031
+            ],
+            "attainable": [
+              -15.592101343079573,
+              -7.472087069052375
+            ],
+            "flips": 2,
+            "flip_pct": 1.3888888888888888,
+            "flip_pct_ci95": [
+              0.0,
+              3.4722222222222223
+            ],
+            "lama_wins_by_mask": 286,
+            "migan_wins_by_mask": 2,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 1,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -14.335645840684366,
+            "gap_high": -10.022460691268659,
+            "gap_pooled": -12.179053265976513,
+            "gap_pooled_ci95": [
+              -13.109143817459374,
+              -11.311076697901525
+            ],
+            "attainable": [
+              -15.830187030628117,
+              -8.52791950132491
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 288,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          }
+        }
+      },
+      "pipeline_effect_on_placement_contrast": {
+        "LaMa-Zoo": {
+          "mean_difference_of_paired_changes": 5.024810879129088,
+          "ci95": [
+            3.180728493979485,
+            6.894431177004459
+          ]
+        },
+        "MI-GAN-zero-hard": {
+          "mean_difference_of_paired_changes": 0.3911891693456305,
+          "ci95": [
+            0.1711005392846548,
+            0.6132150273252692
+          ]
+        }
+      },
+      "hard_composite_effect": {
+        "boundary_mae": -3.816152107901871,
+        "interior_mae": 0.0,
+        "hole_mae": -1.1660463047317333,
+        "seam_jump_255": -45.167290495501625
+      },
+      "lama_placement_direction_flips": 86,
+      "lama_placement_delta_change": 5.024810879129088
+    },
+    "CamVid": {
+      "pairs": 128,
+      "pipelines": {
+        "LaMa-archived": {
+          "boundary_mae": {
+            "low_mean": 33.53471135196742,
+            "high_mean": 28.791383025236428,
+            "pooled_mean": 31.163047188601922,
+            "high_minus_low": -4.743328326730989,
+            "ci95": [
+              -7.0820681154873455,
+              -2.2563879298832044
+            ],
+            "pct_higher": 36.71875,
+            "block8_ci95": [
+              -7.107705152229755,
+              -2.201389912806918
+            ],
+            "sequence_change": {
+              "0001TP": -6.786813924554735,
+              "0006R0": 0.6649989634752274,
+              "0016E5": -7.024877122603357,
+              "Seq05VD": -5.826621223241091
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -4.06216646078974,
+              "0006R0": -6.546104090133061,
+              "0016E5": -3.9828120614401996,
+              "Seq05VD": -4.382230694560955
+            }
+          },
+          "interior_mae": {
+            "low_mean": 31.463094559148885,
+            "high_mean": 27.51495336415246,
+            "pooled_mean": 29.489023961650673,
+            "high_minus_low": -3.948141194996424,
+            "ci95": [
+              -7.2737898798368406,
+              -0.5456955901900092
+            ],
+            "pct_higher": 39.0625,
+            "block8_ci95": [
+              -7.251260530392756,
+              -0.4000649166118828
+            ],
+            "sequence_change": {
+              "0001TP": -3.5049563855864108,
+              "0006R0": -3.092847834341228,
+              "0016E5": -4.253527126275003,
+              "Seq05VD": -4.941233433783054
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -4.095869464799762,
+              "0006R0": -4.233238981881489,
+              "0016E5": -3.846345884570231,
+              "Seq05VD": -3.617110448734214
+            }
+          },
+          "hole_mae": {
+            "low_mean": 32.09608849720098,
+            "high_mean": 27.904973493423313,
+            "pooled_mean": 30.000530995312147,
+            "high_minus_low": -4.191115003777668,
+            "ci95": [
+              -7.140799389380845,
+              -1.1461533125839198
+            ],
+            "pct_higher": 42.96875,
+            "block8_ci95": [
+              -7.138038761186181,
+              -1.0212570945441257
+            ],
+            "sequence_change": {
+              "0001TP": -4.507745988667011,
+              "0006R0": -1.9446166465058923,
+              "0016E5": -5.100328754633665,
+              "Seq05VD": -5.211768625304103
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -4.085571342147887,
+              "0006R0": -4.939947789534926,
+              "0016E5": -3.8880437534923353,
+              "Seq05VD": -3.850897129935523
+            }
+          }
+        },
+        "LaMa-Zoo": {
+          "boundary_mae": {
+            "low_mean": 4.7599159872333985,
+            "high_mean": 6.445229751989245,
+            "pooled_mean": 5.602572869611322,
+            "high_minus_low": 1.685313764755847,
+            "ci95": [
+              1.2783940020381124,
+              2.115376669808029
+            ],
+            "pct_higher": 75.0,
+            "block8_ci95": [
+              1.2870055524581403,
+              2.1212169106001966
+            ],
+            "sequence_change": {
+              "0001TP": 1.1602641781792045,
+              "0006R0": 2.9230639775050804,
+              "0016E5": 1.1356630537193269,
+              "Seq05VD": 1.522263849619776
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": 1.8603302936147277,
+              "0006R0": 1.2727303605061024,
+              "0016E5": 1.868530668434687,
+              "Seq05VD": 1.7396637364678706
+            }
+          },
+          "interior_mae": {
+            "low_mean": 9.640031101298518,
+            "high_mean": 11.870407596870791,
+            "pooled_mean": 10.755219349084655,
+            "high_minus_low": 2.2303764955722727,
+            "ci95": [
+              0.9896936920267763,
+              3.526684713015129
+            ],
+            "pct_higher": 60.15625,
+            "block8_ci95": [
+              0.9047942523102392,
+              3.562574221696195
+            ],
+            "sequence_change": {
+              "0001TP": 1.3081080047413707,
+              "0006R0": 5.357177169935312,
+              "0016E5": 0.7750742603093386,
+              "Seq05VD": 1.4811465473030694
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": 2.53779932584924,
+              "0006R0": 1.1881096041179262,
+              "0016E5": 2.7154772406599172,
+              "Seq05VD": 2.480119811662007
+            }
+          },
+          "hole_mae": {
+            "low_mean": 8.148884899856057,
+            "high_mean": 10.212714679073542,
+            "pooled_mean": 9.1807997894648,
+            "high_minus_low": 2.0638297792174853,
+            "ci95": [
+              1.1113090116123203,
+              3.048159420832235
+            ],
+            "pct_higher": 65.625,
+            "block8_ci95": [
+              1.0576556394880754,
+              3.073498204394127
+            ],
+            "sequence_change": {
+              "0001TP": 1.2629337434191257,
+              "0006R0": 4.613420588430017,
+              "0016E5": 0.8852541621308774,
+              "Seq05VD": 1.493710622889921
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": 2.3307951244836054,
+              "0006R0": 1.2139661761466414,
+              "0016E5": 2.456688318246355,
+              "Seq05VD": 2.2538694979933402
+            }
+          },
+          "seam_jump_255": {
+            "low_mean": 5.185350203886628,
+            "high_mean": 8.417209168896079,
+            "pooled_mean": 6.801279686391354,
+            "high_minus_low": 3.231858965009451,
+            "ci95": [
+              2.5760085395537318,
+              3.9387503443285823
+            ],
+            "pct_higher": 79.6875,
+            "block8_ci95": [
+              2.549846389517188,
+              3.9698706668801607
+            ],
+            "sequence_change": {
+              "0001TP": 1.3960502967238426,
+              "0006R0": 5.527343653142452,
+              "0016E5": 2.9706488847732544,
+              "Seq05VD": 3.0333930253982544
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": 3.8437951877713203,
+              "0006R0": 2.4666974022984505,
+              "0016E5": 3.31892899175485,
+              "Seq05VD": 3.298014278213183
+            }
+          }
+        },
+        "MI-GAN-zero-blend": {
+          "boundary_mae": {
+            "low_mean": 25.553989526815712,
+            "high_mean": 22.481861396227032,
+            "pooled_mean": 24.017925461521372,
+            "high_minus_low": -3.0721281305886805,
+            "ci95": [
+              -4.9467814801028,
+              -1.1357017516274943
+            ],
+            "pct_higher": 39.84375,
+            "block8_ci95": [
+              -4.927971689758124,
+              -1.0942763325874698
+            ],
+            "sequence_change": {
+              "0001TP": -3.2814645441249013,
+              "0006R0": 0.7097503403201699,
+              "0016E5": -4.0875970385968685,
+              "Seq05VD": -5.629201279953122
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -3.0023493260766068,
+              "0006R0": -4.332754287558298,
+              "0016E5": -2.7336384945859513,
+              "Seq05VD": -2.2197704141338668
+            }
+          },
+          "interior_mae": {
+            "low_mean": 23.996080254437402,
+            "high_mean": 22.247218406118918,
+            "pooled_mean": 23.12164933027816,
+            "high_minus_low": -1.7488618483184837,
+            "ci95": [
+              -4.354020517675963,
+              0.9141409047515461
+            ],
+            "pct_higher": 46.875,
+            "block8_ci95": [
+              -4.33480233346927,
+              0.9142367413369346
+            ],
+            "sequence_change": {
+              "0001TP": 0.6976238975767046,
+              "0006R0": -0.11327173560857773,
+              "0016E5": -1.2132680509239435,
+              "Seq05VD": -6.366531504318118
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -2.564357096950213,
+              "0006R0": -2.294058552555119,
+              "0016E5": -1.9273931141166638,
+              "Seq05VD": -0.20963862965193888
+            }
+          },
+          "hole_mae": {
+            "low_mean": 24.472108253394254,
+            "high_mean": 22.318915113282856,
+            "pooled_mean": 23.395511683338555,
+            "high_minus_low": -2.153193140111398,
+            "ci95": [
+              -4.477437201239809,
+              0.22932344170840177
+            ],
+            "pct_higher": 42.96875,
+            "block8_ci95": [
+              -4.482670035176852,
+              0.2535307945436213
+            ],
+            "sequence_change": {
+              "0001TP": -0.5182082823012024,
+              "0006R0": 0.13820705935359,
+              "0016E5": -2.091535145882517,
+              "Seq05VD": -6.141236191615462
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -2.6981880927147963,
+              "0006R0": -2.9169932065997273,
+              "0016E5": -2.173745804854358,
+              "Seq05VD": -0.8238454562767098
+            }
+          },
+          "seam_jump_255": {
+            "low_mean": 101.9354721903801,
+            "high_mean": 91.44313594698906,
+            "pooled_mean": 96.68930406868458,
+            "high_minus_low": -10.492336243391037,
+            "ci95": [
+              -16.733196663483977,
+              -4.015920843183999
+            ],
+            "pct_higher": 37.5,
+            "block8_ci95": [
+              -16.414061822369696,
+              -4.340849141404033
+            ],
+            "sequence_change": {
+              "0001TP": -21.255505919456482,
+              "0006R0": 9.152642726898193,
+              "0016E5": -14.83596420288086,
+              "Seq05VD": -15.030517578125
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -6.904613018035889,
+              "0006R0": -17.04066256682078,
+              "0016E5": -9.04446025689443,
+              "Seq05VD": -8.97960913181305
+            }
+          }
+        },
+        "MI-GAN-zero-hard": {
+          "boundary_mae": {
+            "low_mean": 21.488205237255897,
+            "high_mean": 18.896924167347606,
+            "pooled_mean": 20.192564702301752,
+            "high_minus_low": -2.591281069908291,
+            "ci95": [
+              -4.216587391747453,
+              -0.9048725329921585
+            ],
+            "pct_higher": 39.0625,
+            "block8_ci95": [
+              -4.224537700647488,
+              -0.8698273186018926
+            ],
+            "sequence_change": {
+              "0001TP": -2.255968004465103,
+              "0006R0": 0.43882508762180805,
+              "0016E5": -3.5085125360637903,
+              "Seq05VD": -5.039468826726079
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -2.7030520917226872,
+              "0006R0": -3.6013164557516575,
+              "0016E5": -2.285537247856458,
+              "Seq05VD": -1.7752184843023617
+            }
+          },
+          "interior_mae": {
+            "low_mean": 23.996080254437402,
+            "high_mean": 22.247218406118918,
+            "pooled_mean": 23.12164933027816,
+            "high_minus_low": -1.7488618483184837,
+            "ci95": [
+              -4.354020517675963,
+              0.9141409047515461
+            ],
+            "pct_higher": 46.875,
+            "block8_ci95": [
+              -4.33480233346927,
+              0.9142367413369346
+            ],
+            "sequence_change": {
+              "0001TP": 0.6976238975767046,
+              "0006R0": -0.11327173560857773,
+              "0016E5": -1.2132680509239435,
+              "Seq05VD": -6.366531504318118
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -2.564357096950213,
+              "0006R0": -2.294058552555119,
+              "0016E5": -1.9273931141166638,
+              "Seq05VD": -0.20963862965193888
+            }
+          },
+          "hole_mae": {
+            "low_mean": 23.229785413423087,
+            "high_mean": 21.223517606267706,
+            "pooled_mean": 22.226651509845397,
+            "high_minus_low": -2.006267807155382,
+            "ci95": [
+              -4.261396465408325,
+              0.31200770969007857
+            ],
+            "pct_higher": 44.53125,
+            "block8_ci95": [
+              -4.264854342000035,
+              0.3298537148293688
+            ],
+            "sequence_change": {
+              "0001TP": -0.20486239227466285,
+              "0006R0": 0.055424682796001434,
+              "0016E5": -1.9145931117236614,
+              "Seq05VD": -5.961040407419205
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -2.606736278782288,
+              "0006R0": -2.6934986371391765,
+              "0016E5": -2.0368260389659554,
+              "Seq05VD": -0.6880102737341076
+            }
+          },
+          "seam_jump_255": {
+            "low_mean": 54.755180928856134,
+            "high_mean": 49.38487412407994,
+            "pooled_mean": 52.07002752646804,
+            "high_minus_low": -5.370306804776192,
+            "ci95": [
+              -8.714201120380313,
+              -1.8635515375062848
+            ],
+            "pct_higher": 37.5,
+            "block8_ci95": [
+              -8.522008533775807,
+              -2.025528430659324
+            ],
+            "sequence_change": {
+              "0001TP": -10.230224609375,
+              "0006R0": 5.945339798927307,
+              "0016E5": -8.48847097158432,
+              "Seq05VD": -8.707871437072754
+            },
+            "leave_one_sequence_out_change": {
+              "0001TP": -3.7503342032432556,
+              "0006R0": -9.14218900601069,
+              "0016E5": -4.330918749173482,
+              "Seq05VD": -4.257785260677338
+            }
+          }
+        }
+      },
+      "model_ordering": {
+        "archived": {
+          "boundary_mae": {
+            "gap_low": 7.980721825151704,
+            "gap_high": 6.309521629009396,
+            "gap_pooled": 7.14512172708055,
+            "gap_pooled_ci95": [
+              6.633953257951362,
+              7.642362459264405
+            ],
+            "attainable": [
+              4.969111300306395,
+              9.321132153854705
+            ],
+            "flips": 6,
+            "flip_pct": 4.6875,
+            "flip_pct_ci95": [
+              0.78125,
+              9.375
+            ],
+            "lama_wins_by_mask": 6,
+            "migan_wins_by_mask": 250,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "interior_mae": {
+            "gap_low": 7.467014304711483,
+            "gap_high": 5.267734958033543,
+            "gap_pooled": 6.367374631372513,
+            "gap_pooled_ci95": [
+              5.6276750324286695,
+              7.095312590809043
+            ],
+            "attainable": [
+              3.232271184970159,
+              9.502478077774867
+            ],
+            "flips": 21,
+            "flip_pct": 16.40625,
+            "flip_pct_ci95": [
+              10.15625,
+              22.65625
+            ],
+            "lama_wins_by_mask": 23,
+            "migan_wins_by_mask": 233,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 14,
+            "fixed_cohort_winner": "MI-GAN"
+          },
+          "hole_mae": {
+            "gap_low": 7.623980243806727,
+            "gap_high": 5.586058380140457,
+            "gap_pooled": 6.605019311973592,
+            "gap_pooled_ci95": [
+              5.96723410555569,
+              7.22305019333362
+            ],
+            "attainable": [
+              3.9299922922509722,
+              9.280046331696212
+            ],
+            "flips": 14,
+            "flip_pct": 10.9375,
+            "flip_pct_ci95": [
+              6.25,
+              16.40625
+            ],
+            "lama_wins_by_mask": 14,
+            "migan_wins_by_mask": 242,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 8,
+            "fixed_cohort_winner": "MI-GAN"
+          }
+        },
+        "corrected_with_native_migan_blend": {
+          "boundary_mae": {
+            "gap_low": -20.794073539582314,
+            "gap_high": -16.036631644237787,
+            "gap_pooled": -18.41535259191005,
+            "gap_pooled_ci95": [
+              -19.684959257510855,
+              -17.14357127486437
+            ],
+            "attainable": [
+              -23.176406433049124,
+              -13.654298750770977
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 256,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -14.356049153138883,
+            "gap_high": -10.376810809248127,
+            "gap_pooled": -12.366429981193505,
+            "gap_pooled_ci95": [
+              -13.999646364140972,
+              -10.771625701377161
+            ],
+            "attainable": [
+              -17.668885909370147,
+              -7.063974053016864
+            ],
+            "flips": 5,
+            "flip_pct": 3.90625,
+            "flip_pct_ci95": [
+              1.5625,
+              6.25
+            ],
+            "lama_wins_by_mask": 251,
+            "migan_wins_by_mask": 5,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 3,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -16.323223353538197,
+            "gap_high": -12.106200434209313,
+            "gap_pooled": -14.214711893873755,
+            "gap_pooled_ci95": [
+              -15.709277238347568,
+              -12.737692160371807
+            ],
+            "attainable": [
+              -19.216068281093612,
+              -9.213355506653897
+            ],
+            "flips": 1,
+            "flip_pct": 0.78125,
+            "flip_pct_ci95": [
+              0.0,
+              2.34375
+            ],
+            "lama_wins_by_mask": 255,
+            "migan_wins_by_mask": 1,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          }
+        },
+        "corrected_with_migan_hard_composite": {
+          "boundary_mae": {
+            "gap_low": -16.7282892500225,
+            "gap_high": -12.45169441535836,
+            "gap_pooled": -14.58999183269043,
+            "gap_pooled_ci95": [
+              -15.691360818000248,
+              -13.488924561270323
+            ],
+            "attainable": [
+              -18.707816560345236,
+              -10.472167105035624
+            ],
+            "flips": 0,
+            "flip_pct": 0.0,
+            "flip_pct_ci95": [
+              0.0,
+              0.0
+            ],
+            "lama_wins_by_mask": 256,
+            "migan_wins_by_mask": 0,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 0,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "interior_mae": {
+            "gap_low": -14.356049153138883,
+            "gap_high": -10.376810809248127,
+            "gap_pooled": -12.366429981193505,
+            "gap_pooled_ci95": [
+              -13.999646364140972,
+              -10.771625701377161
+            ],
+            "attainable": [
+              -17.668885909370147,
+              -7.063974053016864
+            ],
+            "flips": 5,
+            "flip_pct": 3.90625,
+            "flip_pct_ci95": [
+              1.5625,
+              6.25
+            ],
+            "lama_wins_by_mask": 251,
+            "migan_wins_by_mask": 5,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 3,
+            "fixed_cohort_winner": "LaMa"
+          },
+          "hole_mae": {
+            "gap_low": -15.08090051356703,
+            "gap_high": -11.010802927194163,
+            "gap_pooled": -13.045851720380597,
+            "gap_pooled_ci95": [
+              -14.484686813048029,
+              -11.623161339848593
+            ],
+            "attainable": [
+              -17.86865160393063,
+              -8.223051836830564
+            ],
+            "flips": 1,
+            "flip_pct": 0.78125,
+            "flip_pct_ci95": [
+              0.0,
+              2.34375
+            ],
+            "lama_wins_by_mask": 255,
+            "migan_wins_by_mask": 1,
+            "ties_by_mask": 0,
+            "ties_at_either_placement": 0,
+            "flips_at_least_1_point_each": 1,
+            "fixed_cohort_winner": "LaMa"
+          }
+        }
+      },
+      "pipeline_effect_on_placement_contrast": {
+        "LaMa-Zoo": {
+          "mean_difference_of_paired_changes": 6.428642091486836,
+          "ci95": [
+            4.161994940986915,
+            8.580825522731173
+          ]
+        },
+        "MI-GAN-zero-hard": {
+          "mean_difference_of_paired_changes": 0.4808470606803894,
+          "ci95": [
+            0.1956874302777578,
+            0.759070977983356
+          ]
+        }
+      },
+      "hard_composite_effect": {
+        "boundary_mae": -3.8253607592196204,
+        "interior_mae": 0.0,
+        "hole_mae": -1.168860173493158,
+        "seam_jump_255": -44.61927654221654
+      },
+      "lama_placement_direction_flips": 57,
+      "lama_placement_delta_change": 6.428642091486836
+    }
+  },
+  "matched": {
+    "ADE20K": {
+      "images": 24,
+      "pipelines": {
+        "LaMa-archived": {
+          "mean_guided_change": -2.348660553495089,
+          "guided_ci95": [
+            -4.941388393441836,
+            0.2670662275825934
+          ],
+          "mean_random_change": -0.6800133734941483,
+          "random_ci95": [
+            -3.3933127329995236,
+            1.9301421009004114
+          ],
+          "mean_guided_absolute_change": 5.310567716757457,
+          "mean_random_absolute_change": 5.014918620387713,
+          "guided_minus_random_absolute_change": 0.29564909636974335,
+          "difference_ci95": [
+            -0.9236156226446232,
+            1.517188108215729
+          ]
+        },
+        "LaMa-Zoo": {
+          "mean_guided_change": 1.114941225387156,
+          "guided_ci95": [
+            0.5492858573173482,
+            1.7250230202140904
+          ],
+          "mean_random_change": 0.2627785550430417,
+          "random_ci95": [
+            -0.3887156404865285,
+            0.9261626195317754
+          ],
+          "mean_guided_absolute_change": 1.3002731449281175,
+          "mean_random_absolute_change": 1.3551784136022131,
+          "guided_minus_random_absolute_change": -0.054905268674095474,
+          "difference_ci95": [
+            -0.5881621065782383,
+            0.5735927288575718
+          ]
+        },
+        "MI-GAN-zero-blend": {
+          "mean_guided_change": -1.9687942539652188,
+          "guided_ci95": [
+            -4.0113532822579145,
+            0.10192039888352109
+          ],
+          "mean_random_change": -1.0853907093405724,
+          "random_ci95": [
+            -3.2197040071090064,
+            0.9062475788717445
+          ],
+          "mean_guided_absolute_change": 4.449843180676301,
+          "mean_random_absolute_change": 3.955505850414435,
+          "guided_minus_random_absolute_change": 0.49433733026186627,
+          "difference_ci95": [
+            -0.3734152391552925,
+            1.3654453478132684
+          ]
+        },
+        "MI-GAN-zero-hard": {
+          "mean_guided_change": -1.5023685370882351,
+          "guided_ci95": [
+            -3.419552588214477,
+            0.4359506738061697
+          ],
+          "mean_random_change": -1.0128280147910118,
+          "random_ci95": [
+            -2.917837933637202,
+            0.7924514977882302
+          ],
+          "mean_guided_absolute_change": 3.914693184196949,
+          "mean_random_absolute_change": 3.393129942317804,
+          "guided_minus_random_absolute_change": 0.5215632418791453,
+          "difference_ci95": [
+            -0.3510549866283933,
+            1.3702800590544937
+          ]
+        }
+      }
+    },
+    "CamVid": {
+      "images": 24,
+      "pipelines": {
+        "LaMa-archived": {
+          "mean_guided_change": -2.3666499803463616,
+          "guided_ci95": [
+            -4.176584755380949,
+            -0.2845224024107063
+          ],
+          "mean_random_change": -1.4598359043399494,
+          "random_ci95": [
+            -3.1990763560558357,
+            0.33327187256266666
+          ],
+          "mean_guided_absolute_change": 5.007934321959813,
+          "mean_random_absolute_change": 5.101372487843037,
+          "guided_minus_random_absolute_change": -0.09343816588322322,
+          "difference_ci95": [
+            -1.4242245334511003,
+            1.1752782218779125
+          ]
+        },
+        "LaMa-Zoo": {
+          "mean_guided_change": 0.646250625140965,
+          "guided_ci95": [
+            0.08016685858213654,
+            1.2205106520559639
+          ],
+          "mean_random_change": 0.08738974574953318,
+          "random_ci95": [
+            -0.41904106483949966,
+            0.5597171164117752
+          ],
+          "mean_guided_absolute_change": 1.4597122169410188,
+          "mean_random_absolute_change": 1.1309440635765593,
+          "guided_minus_random_absolute_change": 0.3287681533644597,
+          "difference_ci95": [
+            -0.19399969722144306,
+            0.8566864791403832
+          ]
+        },
+        "MI-GAN-zero-blend": {
+          "mean_guided_change": -1.2940159998834133,
+          "guided_ci95": [
+            -2.9509768929953375,
+            0.6554221920669075
+          ],
+          "mean_random_change": -1.8668449173370998,
+          "random_ci95": [
+            -2.8329207895634076,
+            -0.8511801009687288
+          ],
+          "mean_guided_absolute_change": 4.774461779743433,
+          "mean_random_absolute_change": 4.456718638539314,
+          "guided_minus_random_absolute_change": 0.31774314120411873,
+          "difference_ci95": [
+            -0.6840837638204296,
+            1.3981481137064595
+          ]
+        },
+        "MI-GAN-zero-hard": {
+          "mean_guided_change": -1.1141532411177952,
+          "guided_ci95": [
+            -2.6218957725601895,
+            0.6716283325416341
+          ],
+          "mean_random_change": -1.6870780382305384,
+          "random_ci95": [
+            -2.547328326618299,
+            -0.7798377886259311
+          ],
+          "mean_guided_absolute_change": 4.270951387782891,
+          "mean_random_absolute_change": 4.0977315821995335,
+          "guided_minus_random_absolute_change": 0.1732198055833578,
+          "difference_ci95": [
+            -0.8194198800871769,
+            1.178799691842869
+          ]
+        }
+      }
+    }
+  }
+}

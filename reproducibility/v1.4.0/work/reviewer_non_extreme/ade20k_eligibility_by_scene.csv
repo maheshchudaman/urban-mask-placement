@@ -1,0 +1,10 @@
+scene,candidates,eligible,no_valid,insufficient_gap
+alley,8,6,0,2
+apartment_building_outdoor,6,5,0,1
+building_facade,23,16,0,7
+highway,30,23,0,7
+parking_lot,3,3,0,0
+plaza,3,2,0,1
+roundabout,5,4,0,1
+skyscraper,31,23,0,8
+street,203,190,0,13

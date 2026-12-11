@@ -1,0 +1,62 @@
+{
+  "release": "v1.4.0",
+  "python_reference": "3.12.16",
+  "platform_reference": "macOS arm64",
+  "raster": {
+    "width": 256,
+    "height": 256,
+    "channels": "RGB uint8",
+    "mask_side": 96,
+    "inner_boundary_width": 8
+  },
+  "coordinates": "zero-based (x,y), right and bottom excluded",
+  "inference": {
+    "zero_fill_uint8": 0,
+    "gray_fill_uint8": 127,
+    "cpu_execution_provider": "CPUExecutionProvider",
+    "intra_threads": 4,
+    "inter_threads": 1,
+    "lama_zoo_helper_sha256": "be586fccc27e4ca8f8f9de5e6ceed32c955ec18f36b01296ac851106a55a1054",
+    "lama_full_cohort_backend": "PyTorch MPS with dequantized graph and orthonormal FFT",
+    "lama_mask_at_runner": {
+      "hole": 255,
+      "visible": 0
+    },
+    "migan_mask_at_export": {
+      "hole": 0,
+      "visible": 255
+    },
+    "migan_preblend_tensor": "/Resize_2_output_0"
+  },
+  "resampling": {
+    "replicates": 10000,
+    "cohort_and_controls_seed": 20261211,
+    "cross_dataset_seeds_ADE20K_CamVid": [
+      20261211,
+      20261212
+    ],
+    "texture_seed": 917355,
+    "matched_seed": 429166,
+    "cohort_and_texture_CamVid_block": 4,
+    "matched_CamVid_blocks": [
+      2,
+      3
+    ],
+    "CamVid_source_fps": 30
+  },
+  "matching": {
+    "base_seed": 429137,
+    "per_anchor_seed": "base seed plus CRC32 of ASCII image identifier"
+  },
+  "section_8_3": {
+    "gap": "LaMa MAE minus MI-GAN MAE",
+    "points_per_fraction": 100,
+    "tie": "exact zero with full saved precision",
+    "reversal": "opposite nonzero signs at low and high",
+    "margin_points_at_both_placements": 1
+  },
+  "non_extreme_design": "work/reviewer_non_extreme/protocol.json",
+  "ranking_protocol": "work/reviewer_ranking/mat_protocol.json",
+  "precision_protocol": "work/reviewer_precision/protocol.json",
+  "perceptual_protocol": "work/reviewer_perceptual/protocol.json"
+}

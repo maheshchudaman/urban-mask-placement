@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.DS_Store
+*.onnx
+*.pth
+*.pt
+*.safetensors
+*.zip
+*.png
+ADEChallengeData2016/
+mask_coverage_metric_study/models/
+work/inference_validation/lama.py

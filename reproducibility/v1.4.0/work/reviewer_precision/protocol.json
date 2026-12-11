@@ -1,0 +1,13 @@
+{
+  "practical_margin_mae_points": 1,
+  "sensitivity_margins_mae_points": [0.5, 2],
+  "ade_sampling": "Randomly order unused validation images within each of the ten Appendix C scene categories and take up to the first eight eligible per scene. Exclude all 60 previously sampled Appendix C images.",
+  "ade_seed": 6340428,
+  "bdd_sampling": "Randomly order BDD100K semantic validation keyframes by index, without replacement, and take the first 24 eligible unique source video IDs. Stop screening once the target is reached. Treat BDD100K as an external driving domain.",
+  "bdd_seed": 6340429,
+  "bootstrap_seed": 6340430,
+  "bootstrap_replicates": 10000,
+  "bootstrap": "Resample images within fixed ADE20K scene strata, or source videos for BDD100K (one keyframe per video). Use a common set of draws across models and endpoints.",
+  "selection": "Unchanged Section 5.5 search and tie rules. Retain the guided destination and every admissible reference. Average reference outcomes per anchor, then weight anchors equally.",
+  "inference": "Corrected LaMa-Zoo and MI-GAN-zero-hard, zero-filled canonical input, original 8-pixel inner boundary MAE and 96 x 96 mask."
+}

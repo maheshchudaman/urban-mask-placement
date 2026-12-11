@@ -1,0 +1,140 @@
+[
+  {
+    "image": "ADE_val_00000857",
+    "placement": "low",
+    "x": 112,
+    "y": 96,
+    "tests": {
+      "gray": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "white": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "noise": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000857",
+    "placement": "high",
+    "x": 144,
+    "y": 144,
+    "tests": {
+      "gray": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "white": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "noise": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000787",
+    "placement": "low",
+    "x": 144,
+    "y": 64,
+    "tests": {
+      "gray": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "white": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "noise": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000787",
+    "placement": "high",
+    "x": 16,
+    "y": 64,
+    "tests": {
+      "gray": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "white": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "noise": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      }
+    }
+  },
+  {
+    "image": "0001TP_006720",
+    "placement": "low",
+    "x": 128,
+    "y": 16,
+    "tests": {
+      "gray": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "white": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "noise": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      }
+    }
+  },
+  {
+    "image": "0001TP_006720",
+    "placement": "high",
+    "x": 64,
+    "y": 32,
+    "tests": {
+      "gray": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "white": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      },
+      "noise": {
+        "mae_255": 0.0,
+        "maximum_255": 0,
+        "pixels_changed": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "scope": "ADE20K validation scenes outside the nine original urban categories; frozen before model inference; scene strata finalized using annotation availability alone; exterior had four images with three valid locations and was replaced by mountain before inference",
+  "scene_strata": [
+    "airport_terminal",
+    "beach",
+    "bedroom",
+    "broadleaf",
+    "conference_room",
+    "kitchen",
+    "living_room",
+    "mountain",
+    "mountain_snowy",
+    "park"
+  ],
+  "images_per_scene": 6,
+  "image_seed": 2026121201,
+  "placement_seed": 2026121202,
+  "image_sampling": "ascending scene name; sort candidate IDs within scene, then a single PCG64 stream permutes each list; select first six with at least three valid grid locations",
+  "spatial_sampling": "three distinct locations drawn uniformly from the row-major list of valid grid positions using PCG64 with placement_seed plus decimal ADE20K identifier; valid means at least 346 of 384 annotated cross-perimeter pairs",
+  "geometry": "256 x 256 center crop, 96 x 96 square, original nine by nine grid at 16-pixel steps",
+  "transition_handling": "assign sampled locations lower/middle/upper by exact rational transition rate, breaking ties by original draw order; keep all draws including equal transition rates and gaps below 3 percentage points",
+  "primary_frequency": "fraction of all three unordered sampled pairs per image with an absolute boundary RGB MAE difference of at least 1 point; additionally report 2 points and the fraction of images with at least one 1-point difference",
+  "signed_summary": "upper minus lower, middle minus lower, and upper minus middle; include all sampled images; use the original draw order for equal-rate placements",
+  "other_checks": "report the fraction of draws with upper-minus-lower transition gap below 3 percentage points, mean of the two adjacent absolute changes, and whether the model ordering reverses among three sampled placements",
+  "bootstrap": "10,000 draws with a fixed allocation per scene, resample images within each scene and carry all three placements together; percentile intervals conditional on these scenes",
+  "bootstrap_seed": 2026121203,
+  "engines": "corrected Zoo-preprocessed LaMa and zero-filled pre-blend hard-composited MI-GAN, ONNX Runtime CPU, four intra-operation and one inter-operation thread"
+}

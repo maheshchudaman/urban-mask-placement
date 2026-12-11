@@ -1,0 +1,9 @@
+Dataset and model,Contrast type,All references,Same |dx| and |dy|,Signed sectors balanced
+ADE20K · LaMa,Signed,0.92 (0.31 to 1.60),1.54 (0.58 to 2.55),1.56 (0.35 to 2.96)
+ADE20K · LaMa,Magnitude,−0.02 (−0.55 to 0.61),0.32 (−0.58 to 1.34),0.38 (−0.71 to 1.62)
+ADE20K · MI-GAN,Signed,−0.51 (−1.79 to 0.71),0.44 (−1.57 to 2.32),−0.45 (−3.17 to 2.10)
+ADE20K · MI-GAN,Magnitude,0.51 (−0.40 to 1.39),0.70 (−0.66 to 1.97),0.75 (−0.73 to 2.16)
+CamVid · LaMa,Signed,0.62 (0.04 to 1.14),0.48 (−0.12 to 1.09),0.43 (−0.30 to 1.21)
+CamVid · LaMa,Magnitude,0.29 (−0.20 to 0.79),0.26 (−0.29 to 0.81),0.34 (−0.33 to 0.99)
+CamVid · MI-GAN,Signed,0.77 (−1.08 to 2.80),0.48 (−1.58 to 2.79),0.70 (−1.68 to 3.32)
+CamVid · MI-GAN,Magnitude,0.25 (−0.61 to 1.11),0.22 (−0.79 to 1.23),0.70 (−0.45 to 1.87)

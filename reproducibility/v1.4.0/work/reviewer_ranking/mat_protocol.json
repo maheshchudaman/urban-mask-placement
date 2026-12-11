@@ -1,0 +1,40 @@
+{
+  "checkpoint_filename": "MAT_Places512_G_fp16.safetensors",
+  "checkpoint_sha256": "309dd6ce6e04034dc4b6b15c7bd2a4844d158e03eb2a139e0eca6b366e40c0de",
+  "checkpoint_url": "https://huggingface.co/Acly/MAT/resolve/f8cc47fcbff3624a12ab408ff7852ae70d63b8d9/MAT_Places512_G_fp16.safetensors",
+  "architecture_repository": "https://github.com/Acly/comfyui-inpaint-nodes",
+  "runner_archive_url": "https://codeload.github.com/Acly/comfyui-inpaint-nodes/zip/5b7681746fe19e563113d27366ba85236bc1ba5b",
+  "runner_archive_sha256": "de9730e6bfb2fe38ee500a1176c2e1d346a4f81d4dcfa36a13ccecb9115447aa",
+  "runner_revision": "5b7681746fe19e563113d27366ba85236bc1ba5b",
+  "architecture_publication": "Li et al., CVPR 2022, DOI 10.1109/CVPR52688.2022.01049",
+  "selection": "First two ascending image identifiers per scene from the ten frozen six-image strata in Appendix C, with all three masks per image. Selection does not use errors.",
+  "runtime": "PyTorch 2.15.0, eager CPU on Apple Silicon, float32 computation with original fp16-stored parameter values, 4 intra-op and 1 inter-op threads",
+  "loader": "safetensors 0.7.0",
+  "seed": 391027,
+  "latent": "Fixed 1 x 512 float32 standard normal from NumPy PCG64 at the recorded seed, reused for every mask",
+  "conditioning": "Image and binary mask only. Empty class vector, no text, no semantic map, no upscaler, truncation psi 1, noise mode none. Torch CPU seed reset before each prediction to fix stochastic dropout.",
+  "input": "Zero-fill the 96 x 96 hole at 256 x 256, then nearest-exact upscale RGB and mask to 512 x 512. RGB is float32 NCHW in [-1,1]. Known-region binary mask is 1 outside and 0 inside.",
+  "output": "Bilinear resize to 256 x 256 with align_corners=False, map [-1,1] to [0,255], clamp and round to uint8, then hard-composite original observed RGB outside the hole.",
+  "metrics": [
+    "boundary_mae",
+    "interior_mae",
+    "hole_mae"
+  ],
+  "mask_side_pixels": 96,
+  "boundary_width_pixels": 8,
+  "madin": {
+    "checkpoint_filename": "Places2.pth",
+    "checkpoint_sha256": "03ece60a0f8a512bd4441cd1cf62946d112c94711ee6d99494af2d94cf7ecb15",
+    "checkpoint_url": "https://drive.google.com/file/d/1cfwh-DlUkwg6PwPqrp400vrmgdWKMj9O/view",
+    "architecture_repository": "https://github.com/ohhhyeongsn/MADIN",
+    "runner_revision": "c2ab0ead5706162d5e619e62a0f20e772849c7b0",
+    "frozen_runner_archive": "madin.zip",
+    "runner_archive_sha256": "e5d1c890e2a7c0ffc443ecd9a9b341bf23606094ac7d16cb70fae3eace795104",
+    "architecture_publication": "Oh and Paik, WACV 2026, pp. 1022–1031",
+    "runtime": "PyTorch 2.15.0, eager CPU on Apple Silicon, float32 computation, 4 intra-op and 1 inter-op threads, einops 0.8.1",
+    "seed": 391027,
+    "conditioning": "Image and binary mask only. PyTorch CPU seed reset before each prediction to control the native additive RGB noise with standard deviation 1/128.",
+    "input": "Canonical 256 x 256 RGB in [0,1], float32 NCHW. Known-region binary mask is 1 outside, 0 inside. Zero-fill the 96 x 96 hole before passing both tensors separately.",
+    "output": "Clamp generator output to [0,1] as in the official demo and truncate after scaling by 255, then hard-composite original observed RGB outside the hole. No resizing."
+  }
+}

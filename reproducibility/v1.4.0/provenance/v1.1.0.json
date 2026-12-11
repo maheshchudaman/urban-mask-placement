@@ -1,0 +1,11 @@
+{
+  "prior_release": "IJIES_2027_Reviewer_Evidence_v1.0.0.zip",
+  "sha256": "37fcac70f587127d820a04d9fb0bb2f7ff42786f65103750dbe1344f1d0a7846",
+  "design_hashes": {
+    "protocol.json": "0eabe72d2f7d9fbcd369b519a1c30f17b9e9332a7168bc18abe277e5290ad320",
+    "ade20k_eligibility.csv": "9eba5bd113785609f8c2fedd00d3f1029f74b5e81ab71d2b870e7e666c15d95e",
+    "ade20k_eligibility_by_scene.csv": "5b445ee70a638bec2bd16ce67226f34799ac13883c518f4bbd8a5dbdc97ab03a",
+    "screening.csv": "441f6b7aea477d523d21292b29ed675e7d0ac3827393a765e5959b6782a8bf55",
+    "placements.csv": "2680f964315781ad3c3a1faecfcb8e7f63c0567037b1dfb2f251ca5ae70eff4f"
+  }
+}

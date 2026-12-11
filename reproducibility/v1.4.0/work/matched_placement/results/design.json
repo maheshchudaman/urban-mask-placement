@@ -1,0 +1,29 @@
+{
+  "seed": 429137,
+  "eligible": {
+    "ADE20K": 246,
+    "CamVid": {
+      "0001TP": 32,
+      "0006R0": 31,
+      "0016E5": 32,
+      "Seq05VD": 32
+    }
+  },
+  "selected": 24,
+  "minimum_guided_transition_gap": 0.03,
+  "descriptor_component_limit": 0.8,
+  "descriptor_distance_limit": 1.2,
+  "mask_side": 96,
+  "raster": 256,
+  "model_fingerprints": {
+    "LaMa": [
+      "inpainting_lama_2025jan.onnx",
+      "7df918ac3921d3daf0aae1d219776cf0dc4e4935f035af81841b40adcf74fdf2"
+    ],
+    "MI-GAN": [
+      "migan_pipeline_v2.onnx",
+      "6f1f3530a1a2324b19752018ce756088b07973cda8d7d890034ace5c8a48c40b"
+    ]
+  },
+  "random_reference": "uniform eligible companion at exact guided separation"
+}

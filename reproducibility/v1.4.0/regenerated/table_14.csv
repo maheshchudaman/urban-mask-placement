@@ -1,0 +1,5 @@
+Dataset,Checkpoint,n,Signed contrast (95% interval),Magnitude contrast (95% interval),One-point magnitude margin
+ADE20K,LaMa,40,+1.25 (+0.74 to +1.79),+0.34 (−0.16 to +0.90),inside margin
+ADE20K,MI-GAN,40,+0.91 (−0.02 to +1.82),+0.09 (−0.57 to +0.74),inside margin
+BDD100K,LaMa,24,+0.59 (+0.08 to +1.10),−0.08 (−0.42 to +0.27),inside margin
+BDD100K,MI-GAN,24,+0.30 (−1.83 to +2.31),−0.13 (−1.09 to +0.81),crosses margin

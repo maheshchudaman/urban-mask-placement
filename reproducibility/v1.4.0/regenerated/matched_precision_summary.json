@@ -1,0 +1,223 @@
+{
+  "ADE20K": {
+    "n": 40,
+    "masks": 131,
+    "screened": 63,
+    "sample_groups": {
+      "airport_terminal": 3,
+      "bedroom": 8,
+      "broadleaf": 1,
+      "conference_room": 8,
+      "kitchen": 8,
+      "living_room": 8,
+      "mountain": 1,
+      "mountain_snowy": 1,
+      "park": 2
+    },
+    "models": {
+      "LaMa": {
+        "all references": {
+          "signed": {
+            "mean": 1.2495229909351717,
+            "low": 0.741186071652919,
+            "high": 1.7940435878311594,
+            "width": 1.0528575161782403,
+            "margin_0_5": "above margin",
+            "margin_1": "crosses margin",
+            "margin_2": "inside margin"
+          },
+          "magnitude": {
+            "mean": 0.3433169451697419,
+            "low": -0.16072164605914924,
+            "high": 0.9015925228595731,
+            "width": 1.0623141689187223,
+            "margin_0_5": "crosses margin",
+            "margin_1": "inside margin",
+            "margin_2": "inside margin"
+          }
+        },
+        "single draw": {
+          "signed": {
+            "mean": 1.260289156343788,
+            "low": 0.7660838619922288,
+            "high": 1.7884418444009498,
+            "width": 1.022357982408721,
+            "margin_0_5": "above margin",
+            "margin_1": "crosses margin",
+            "margin_2": "inside margin"
+          },
+          "magnitude": {
+            "mean": 0.35486064618453383,
+            "low": -0.14741069613955912,
+            "high": 0.908248952007852,
+            "width": 1.0556596481474112,
+            "margin_0_5": "crosses margin",
+            "margin_1": "inside margin",
+            "margin_2": "inside margin"
+          }
+        }
+      },
+      "MI-GAN": {
+        "all references": {
+          "signed": {
+            "mean": 0.9063658521821102,
+            "low": -0.019734987057745436,
+            "high": 1.8163171491275225,
+            "width": 1.836052136185268,
+            "margin_0_5": "crosses margin",
+            "margin_1": "crosses margin",
+            "margin_2": "inside margin"
+          },
+          "magnitude": {
+            "mean": 0.08561432672043642,
+            "low": -0.5662699127569795,
+            "high": 0.7410238908293345,
+            "width": 1.307293803586314,
+            "margin_0_5": "crosses margin",
+            "margin_1": "inside margin",
+            "margin_2": "inside margin"
+          }
+        },
+        "single draw": {
+          "signed": {
+            "mean": 0.791237335652113,
+            "low": -0.10833869455382227,
+            "high": 1.6914838664233685,
+            "width": 1.7998225609771907,
+            "margin_0_5": "crosses margin",
+            "margin_1": "crosses margin",
+            "margin_2": "inside margin"
+          },
+          "magnitude": {
+            "mean": 0.11778442189097404,
+            "low": -0.5432142489589751,
+            "high": 0.7798658134415744,
+            "width": 1.3230800624005494,
+            "margin_0_5": "crosses margin",
+            "margin_1": "inside margin",
+            "margin_2": "inside margin"
+          }
+        }
+      }
+    },
+    "guided_transition_gain": 8.579222793461923
+  },
+  "BDD100K": {
+    "n": 24,
+    "masks": 80,
+    "screened": 27,
+    "sample_groups": {
+      "9926cccb-7fe1ae06": 1,
+      "a91b7555-00000975": 1,
+      "8da68893-b3e62028": 1,
+      "837e366b-9d211e25": 1,
+      "a91b7555-00000585": 1,
+      "a176a4bf-47e0e048": 1,
+      "8b8b26ce-00000000": 1,
+      "7f3aaedc-2e9794e9": 1,
+      "863e12b2-e67b4a93": 1,
+      "86e4609e-00000000": 1,
+      "9e1a9cde-5d3bba54": 1,
+      "9c94f476-8107ee6b": 1,
+      "821e597a-b29f6f56": 1,
+      "82b5764d-00000000": 1,
+      "a6f36e54-00000000": 1,
+      "aa7fdc1a-00000000": 1,
+      "a91b7555-00001290": 1,
+      "8e89c195-00000000": 1,
+      "a756dbcb-00000000": 1,
+      "99ebed9d-b6dd94d3": 1,
+      "a91b7555-00001220": 1,
+      "93cab1f8-93cb30a0": 1,
+      "90065da2-00000000": 1,
+      "8b1b78f5-c9c9cdbf": 1
+    },
+    "models": {
+      "LaMa": {
+        "all references": {
+          "signed": {
+            "mean": 0.5946619048093756,
+            "low": 0.08281021883400777,
+            "high": 1.0973227161836496,
+            "width": 1.0145124973496418,
+            "margin_0_5": "crosses margin",
+            "margin_1": "crosses margin",
+            "margin_2": "inside margin"
+          },
+          "magnitude": {
+            "mean": -0.07503032425625455,
+            "low": -0.4216871580704012,
+            "high": 0.27280360790124775,
+            "width": 0.6944907659716489,
+            "margin_0_5": "inside margin",
+            "margin_1": "inside margin",
+            "margin_2": "inside margin"
+          }
+        },
+        "single draw": {
+          "signed": {
+            "mean": 0.5437145863349239,
+            "low": 0.010652261747357762,
+            "high": 1.0643258064131562,
+            "width": 1.0536735446657985,
+            "margin_0_5": "crosses margin",
+            "margin_1": "crosses margin",
+            "margin_2": "inside margin"
+          },
+          "magnitude": {
+            "mean": -0.1075476019953688,
+            "low": -0.492847894007961,
+            "high": 0.27524098967357213,
+            "width": 0.7680888836815332,
+            "margin_0_5": "inside margin",
+            "margin_1": "inside margin",
+            "margin_2": "inside margin"
+          }
+        }
+      },
+      "MI-GAN": {
+        "all references": {
+          "signed": {
+            "mean": 0.3026592855652172,
+            "low": -1.8301745576577053,
+            "high": 2.3079083285604893,
+            "width": 4.138082886218195,
+            "margin_0_5": "crosses margin",
+            "margin_1": "crosses margin",
+            "margin_2": "crosses margin"
+          },
+          "magnitude": {
+            "mean": -0.1336023211479187,
+            "low": -1.0945704382740788,
+            "high": 0.8077514714871843,
+            "width": 1.9023219097612631,
+            "margin_0_5": "crosses margin",
+            "margin_1": "crosses margin",
+            "margin_2": "inside margin"
+          }
+        },
+        "single draw": {
+          "signed": {
+            "mean": 0.1730733240644137,
+            "low": -1.8858304945752025,
+            "high": 2.0976803482820583,
+            "width": 3.9835108428572608,
+            "margin_0_5": "crosses margin",
+            "margin_1": "crosses margin",
+            "margin_2": "crosses margin"
+          },
+          "magnitude": {
+            "mean": -0.033228968580563865,
+            "low": -0.9969550976529717,
+            "high": 0.9102848280842097,
+            "width": 1.9072399257371815,
+            "margin_0_5": "crosses margin",
+            "margin_1": "inside margin",
+            "margin_2": "inside margin"
+          }
+        }
+      }
+    },
+    "guided_transition_gain": 7.231106283356079
+  }
+}

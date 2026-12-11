@@ -1,0 +1,6 @@
+{"key": ["ADE20K-holdout", "ADE_val_00000865", "low"], "scores": {"LaMa-Zoo": {"boundary_mae": 0.11163613200187683, "interior_mae": 0.15350593626499176, "hole_mae": 0.14071238040924072, "seam_jump_255": 11.191840171813965}}}
+{"key": ["CamVid", "0001TP_006720", "low"], "scores": {"LaMa-Zoo": {"boundary_mae": 0.03558610379695892, "interior_mae": 0.08435416966676712, "hole_mae": 0.06945282220840454, "seam_jump_255": 3.813368082046509}}}
+{"key": ["ADE20K-matched", "ADE_val_00000211", "anchor"], "scores": {"LaMa-Zoo": {"boundary_mae": 0.07739202678203583, "interior_mae": 0.10203207284212112, "hole_mae": 0.09450316429138184, "seam_jump_255": 11.30642318725586}}}
+{"key": ["CamVid-matched", "0001TP_006960", "anchor"], "scores": {"LaMa-Zoo": {"boundary_mae": 0.0345606803894043, "interior_mae": 0.09876981377601624, "hole_mae": 0.07915035635232925, "seam_jump_255": 3.407118082046509}}}
+{"key": ["ADE20K-holdout", "ADE_val_00000865", "high"], "scores": {"LaMa-Zoo": {"boundary_mae": 0.09378249943256378, "interior_mae": 0.19384948909282684, "hole_mae": 0.16327343881130219, "seam_jump_255": 8.354166984558105}}}
+{"key": ["CamVid", "0001TP_006720", "high"], "scores": {"LaMa-Zoo": {"boundary_mae": 0.07606115937232971, "interior_mae": 0.07847610116004944, "hole_mae": 0.0777382180094719, "seam_jump_255": 13.997395515441895}}}

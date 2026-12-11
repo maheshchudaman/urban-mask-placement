@@ -1,0 +1,8 @@
+Boundary MAE measure,LaMa,MI-GAN
+Middle − lower (points),0.86 (0.43 to 1.35),−1.23 (−2.95 to 0.48)
+Upper − middle (points),−0.09 (−0.61 to 0.41),−0.31 (−1.99 to 1.31)
+Upper − lower (points),0.77 (0.19 to 1.32),−1.54 (−3.25 to 0.11)
+Mean absolute adjacent change (points),1.56 (1.30 to 1.85),5.30 (4.41 to 6.31)
+All sampled pairs with ≥1 point change (%),58.3 (51.1 to 65.0),83.9 (78.3 to 89.4)
+All sampled pairs with ≥2 points change (%),32.2 (25.0 to 39.4),70.6 (62.8 to 78.3)
+Images with ≥1 point change on any pair (%),86.7 (78.3 to 95.0),96.7 (91.7 to 100.0)

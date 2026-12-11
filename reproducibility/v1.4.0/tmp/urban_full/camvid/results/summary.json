@@ -1,0 +1,130 @@
+{
+  "seed": 20261129,
+  "candidate_images": 701,
+  "eligible_images": 699,
+  "evaluated_images": 128,
+  "total_inferences": 512,
+  "size": 256,
+  "mask_side": 96,
+  "coverage": 0.140625,
+  "offset": 0,
+  "fill": 0,
+  "onnxruntime": "1.31.1",
+  "numpy": "2.3.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "models": {
+    "LaMa": [
+      "inpainting_lama_2025jan.onnx",
+      "7df918ac3921d3daf0aae1d219776cf0dc4e4935f035af81841b40adcf74fdf2"
+    ],
+    "MI-GAN": [
+      "migan_pipeline_v2.onnx",
+      "6f1f3530a1a2324b19752018ce756088b07973cda8d7d890034ace5c8a48c40b"
+    ]
+  },
+  "results": {
+    "LaMa": {
+      "transition_rate": {
+        "low": 0.004647157965254231,
+        "high": 0.1425584326914485,
+        "delta": 0.13791127472619424,
+        "ci95": [
+          0.128424674602291,
+          0.14765535806122387
+        ],
+        "fraction_higher": 1.0
+      },
+      "boundary_mae": {
+        "low": 0.33534711351967417,
+        "high": 0.2879138302523643,
+        "delta": -0.04743328326730989,
+        "ci95": [
+          -0.07438115004333667,
+          -0.021166219097358413
+        ],
+        "fraction_higher": 0.3671875
+      },
+      "interior_mae": {
+        "low": 0.31463094559148885,
+        "high": 0.2751495336415246,
+        "delta": -0.03948141194996424,
+        "ci95": [
+          -0.07358481822520843,
+          -0.005426495846768384
+        ],
+        "fraction_higher": 0.390625
+      },
+      "hole_mae": {
+        "low": 0.3209608849720098,
+        "high": 0.27904973493423313,
+        "delta": -0.04191115003777668,
+        "ci95": [
+          -0.07338872769032605,
+          -0.011002857301355107
+        ],
+        "fraction_higher": 0.4296875
+      }
+    },
+    "MI-GAN": {
+      "transition_rate": {
+        "low": 0.004647157965254231,
+        "high": 0.1425584326914485,
+        "delta": 0.13791127472619424,
+        "ci95": [
+          0.12853585750428323,
+          0.14769388956958365
+        ],
+        "fraction_higher": 1.0
+      },
+      "boundary_mae": {
+        "low": 0.2555398952681571,
+        "high": 0.22481861396227032,
+        "delta": -0.030721281305886805,
+        "ci95": [
+          -0.0512663371344388,
+          -0.0104685563412204
+        ],
+        "fraction_higher": 0.3984375
+      },
+      "interior_mae": {
+        "low": 0.23996080254437402,
+        "high": 0.22247218406118918,
+        "delta": -0.017488618483184837,
+        "ci95": [
+          -0.04471908515042742,
+          0.0090504966534354
+        ],
+        "fraction_higher": 0.46875
+      },
+      "hole_mae": {
+        "low": 0.24472108253394254,
+        "high": 0.22318915113282856,
+        "delta": -0.02153193140111398,
+        "ci95": [
+          -0.046296576075837946,
+          0.0025544449792505464
+        ],
+        "fraction_higher": 0.4296875
+      }
+    }
+  },
+  "dataset": "CamVid",
+  "archive_revision": "aed2085f002fbbd8f22a83e82897c41acaa4da61",
+  "candidate_by_sequence": {
+    "0001TP": 124,
+    "0006R0": 101,
+    "0016E5": 305,
+    "Seq05VD": 171
+  },
+  "eligible_by_sequence": {
+    "0001TP": 124,
+    "0006R0": 101,
+    "0016E5": 304,
+    "Seq05VD": 170
+  },
+  "sample_rule": "32 per sequence, midpoint of equal rank bins in lexicographic frame order",
+  "pair_seed": "seed + crc32(image identifier)",
+  "void_class_excluded_from_perimeter": true,
+  "unlisted_color_frames": 1,
+  "unlisted_color_pixels": 22
+}

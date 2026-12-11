@@ -1,0 +1,7 @@
+File or folder,Role
+checkpoints.csv and MANIFEST.sha256,Checkpoint filenames and hashes plus release file integrity
+provider_audit/ and regenerated/figure2_checks.json,Input and output fingerprints and provider and masking checks
+work/cohort_rerun/ and work/matched_placement/results/,Frozen mask coordinates and per-placement errors for all cohorts
+work/reviewer_controls/ and work/reviewer_triplets/,Fill controls and matched candidate pools with geometry and scores
+work/reviewer_signed/ and regenerated/ordering_*.csv,Frame timing and signed contrasts plus every ordering and reversal flag
+reproduce.py and settings.json,Commands and settings for Tables 3–15 and Figures 1–3

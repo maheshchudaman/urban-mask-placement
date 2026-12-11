@@ -1,0 +1,582 @@
+[
+  {
+    "image": "ADE_val_00000787",
+    "placement": "low",
+    "x": 144,
+    "y": 64,
+    "hole_pixels": 9216,
+    "input_checks": {
+      "reference": {
+        "path": "provider_audit/figure2_rasters/ADE_val_00000787_low_reference.png",
+        "sha256_png": "0223384bd9efa0fc18bb805a8735b6026d110366befbbe956dd31df0a511edcd",
+        "sha256_decoded_pixels": "2bca607a204bc132fa629ffda78a1c4a79e57b3878c8766af75b5e0ca7d37a18",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "zeroed_rgb": {
+        "path": "figure2_inputs/ADE_val_00000787_low_zeroed_rgb.png",
+        "sha256_png": "76325041353ae73c5c4cad94de2daa3c48b93ef50d929f1121fdfc70654947f1",
+        "sha256_decoded_pixels": "0756331fad5c672de28a5ca86f540c69a07544fc348599c858f7543f46d355a5",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "lama_mask": {
+        "path": "figure2_inputs/ADE_val_00000787_low_lama_mask.png",
+        "sha256_png": "09f4790a586e44d7e229ef766fbab7ac0f976a077deeb408b539810b3a7b3e41",
+        "sha256_decoded_pixels": "54a0f5640fede2cf0230eab66b78f7e45ef13332e4847bad9fb8fb6c3badd20f",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "migan_mask": {
+        "path": "figure2_inputs/ADE_val_00000787_low_migan_mask.png",
+        "sha256_png": "9ee928c53b570faf13951386bcb755e281d446ad4b9e556b19734300b23fdc36",
+        "sha256_decoded_pixels": "c8741f1bcaff57df46233a88180d92061b385ff7bea312767c5a78f1fac9e251",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      }
+    },
+    "output_checks": {
+      "LaMa-Zoo": {
+        "raster": {
+          "path": "work/inference_validation/images/ADE_val_00000787_low_LaMa_provider_zero.png",
+          "sha256_png": "7cbfd8e00f7547f9b3af3072311d161b52a35431496415a6c90ed8192ecdda2a",
+          "sha256_decoded_pixels": "cf3f5f698c9fe6d1cfe172c8df9b152a40ac9a43b183d83e9b33e8e15a6699dc",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 0,
+          "pixel_max": 255
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.04617498815059662,
+          "interior_mae": 0.09908314049243927,
+          "hole_mae": 0.08291676640510559,
+          "seam_jump_255": 5.083333492279053
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": -4.6193599700927734e-07,
+          "interior_mae": 6.183981895446777e-07,
+          "hole_mae": 2.8312206268310547e-07,
+          "seam_jump_255": 0.0
+        },
+        "fresh_max_abs_uint8": 1,
+        "fresh_changed_channels": 6,
+        "fresh_score_delta_points": {
+          "boundary_mae": 4.6193599700927734e-05,
+          "interior_mae": 2.0116567611694336e-05,
+          "hole_mae": 2.7567148208618164e-05
+        }
+      },
+      "MI-GAN-zero-hard": {
+        "raster": {
+          "path": "work/cohort_rerun/manuscript/ADE_val_00000787_low_migan.png",
+          "sha256_png": "0c5bb8e3b477de458e72c94f0bcc52410409c8ad941b1624fd2f9a15c9f687c1",
+          "sha256_decoded_pixels": "1facd1d8ad1d9d9277167d069cf03c4e59b817fb8e2aedd51efc78bc3e64a20b",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 0,
+          "pixel_max": 255
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.16055037081241608,
+          "interior_mae": 0.2273874431848526,
+          "hole_mae": 0.20696502923965454,
+          "seam_jump_255": 46.63888931274414
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0,
+          "seam_jump_255": 0.0
+        },
+        "fresh_max_abs_uint8": 0,
+        "fresh_changed_channels": 0,
+        "fresh_score_delta_points": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0
+        }
+      }
+    },
+    "fresh_concealed_pixel_tests_max_abs_uint8": {
+      "gray": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "white": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "noise": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000787",
+    "placement": "high",
+    "x": 16,
+    "y": 64,
+    "hole_pixels": 9216,
+    "input_checks": {
+      "reference": {
+        "path": "provider_audit/figure2_rasters/ADE_val_00000787_high_reference.png",
+        "sha256_png": "0223384bd9efa0fc18bb805a8735b6026d110366befbbe956dd31df0a511edcd",
+        "sha256_decoded_pixels": "2bca607a204bc132fa629ffda78a1c4a79e57b3878c8766af75b5e0ca7d37a18",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "zeroed_rgb": {
+        "path": "figure2_inputs/ADE_val_00000787_high_zeroed_rgb.png",
+        "sha256_png": "23c2de83136a73432844b70f4c3bcc1fe6db76df29b5f8b85a7a8b22a41aaa8c",
+        "sha256_decoded_pixels": "c9aee613f6776cf6f0ff1e37d55c469783ea348af5b87ec527cb7c919030b65d",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "lama_mask": {
+        "path": "figure2_inputs/ADE_val_00000787_high_lama_mask.png",
+        "sha256_png": "e5d0b29a2118621cd83fad62280a26b1375c7bf1951c144b453d94600382e8ae",
+        "sha256_decoded_pixels": "99777188c09ce96d8d173a6f483b3ad92207c1e8c7c05cb90df74d7e15260ea9",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "migan_mask": {
+        "path": "figure2_inputs/ADE_val_00000787_high_migan_mask.png",
+        "sha256_png": "41ac1670436ef5fa9eaa2d7cb6893806ef1ceb52409a5c8df6428b51f916a32b",
+        "sha256_decoded_pixels": "eed3e5d59dd5933cf2bde16ccc7306676353ca2fd86ca15b2fa2da9d14500acb",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      }
+    },
+    "output_checks": {
+      "LaMa-Zoo": {
+        "raster": {
+          "path": "work/inference_validation/images/ADE_val_00000787_high_LaMa_provider_zero.png",
+          "sha256_png": "c98a1aa32d822e86ed56cb1337fda710d318c9e09065ad125846e39fad9c27e6",
+          "sha256_decoded_pixels": "3a6243b3e2212d095d8369136756c5a89d330e70a6b7d61260d80540f9dde7aa",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 0,
+          "pixel_max": 255
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.0702795460820198,
+          "interior_mae": 0.08148693293333054,
+          "hole_mae": 0.07806245237588882,
+          "seam_jump_255": 10.005208015441895
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0,
+          "seam_jump_255": -0.0008687973022460938
+        },
+        "fresh_max_abs_uint8": 1,
+        "fresh_changed_channels": 10,
+        "fresh_score_delta_points": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0
+        }
+      },
+      "MI-GAN-zero-hard": {
+        "raster": {
+          "path": "work/cohort_rerun/manuscript/ADE_val_00000787_high_migan.png",
+          "sha256_png": "c0da64956b340876a554d8fc0b778b01fbb8056bb9196992e56bbfb24af98b4d",
+          "sha256_decoded_pixels": "710a456e9cf6e15b48b9e9e99838fad196a1f8c303f11febc84b38132067d337",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 0,
+          "pixel_max": 255
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.12722213566303253,
+          "interior_mae": 0.107591912150383,
+          "hole_mae": 0.11359003931283951,
+          "seam_jump_255": 32.27604293823242
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0,
+          "seam_jump_255": 0.0
+        },
+        "fresh_max_abs_uint8": 0,
+        "fresh_changed_channels": 0,
+        "fresh_score_delta_points": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0
+        }
+      }
+    },
+    "fresh_concealed_pixel_tests_max_abs_uint8": {
+      "gray": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "white": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "noise": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000857",
+    "placement": "low",
+    "x": 112,
+    "y": 96,
+    "hole_pixels": 9216,
+    "input_checks": {
+      "reference": {
+        "path": "provider_audit/figure2_rasters/ADE_val_00000857_low_reference.png",
+        "sha256_png": "188d75bb079554ba662a6b493f2d1c690883383bb051efc75da67d734f33199c",
+        "sha256_decoded_pixels": "1c821a9484e3861f17a8395d63cc65b806eab9dc11901936768a54a4baaa4f8c",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 12,
+        "pixel_max": 247
+      },
+      "zeroed_rgb": {
+        "path": "figure2_inputs/ADE_val_00000857_low_zeroed_rgb.png",
+        "sha256_png": "503e036e7f7d423f7bd2af993d90c9b77b1eeaecdcaf1f7d3c1669291a691cc2",
+        "sha256_decoded_pixels": "ebc79f8fbed186c33a5156eea31ff96fef2fc3a8531452b866f1de1b068bf94f",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 247
+      },
+      "lama_mask": {
+        "path": "figure2_inputs/ADE_val_00000857_low_lama_mask.png",
+        "sha256_png": "90dea418dfcac4d7cdbd43db50e00d5421938310d7a26278a216a0dd185ba2c2",
+        "sha256_decoded_pixels": "f8cafbaac551b154afaf0865f5501373d8464d44a23c47519acbec0e672e4952",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "migan_mask": {
+        "path": "figure2_inputs/ADE_val_00000857_low_migan_mask.png",
+        "sha256_png": "58dd72843d50bb52ea9a8e12750a99cd080fc907ab2c96acf78db1f3fed25a07",
+        "sha256_decoded_pixels": "a27674568766d8bd514320c4e7a0de157c4df938f125a7fca6ff8af44df8b284",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      }
+    },
+    "output_checks": {
+      "LaMa-Zoo": {
+        "raster": {
+          "path": "work/inference_validation/images/ADE_val_00000857_low_LaMa_provider_zero.png",
+          "sha256_png": "564795796d5abd6b3de5dff6e5b9d1dcb3180b27352d9487b28ab75ca113fc68",
+          "sha256_decoded_pixels": "5b110f39b809af7da54e7cdc1092a968ccf5ed32216abf8958c87a75d9f5b0f7",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 14,
+          "pixel_max": 247
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.054170846939086914,
+          "interior_mae": 0.09785763919353485,
+          "hole_mae": 0.08450889587402344,
+          "seam_jump_255": 5.557291507720947
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": 4.6193599700927734e-07,
+          "interior_mae": 2.0116567611694336e-07,
+          "hole_mae": 2.8312206268310547e-07,
+          "seam_jump_255": 0.0
+        },
+        "fresh_max_abs_uint8": 1,
+        "fresh_changed_channels": 3,
+        "fresh_score_delta_points": {
+          "boundary_mae": 0.0,
+          "interior_mae": 6.109476089477539e-05,
+          "hole_mae": 4.32133674621582e-05
+        }
+      },
+      "MI-GAN-zero-hard": {
+        "raster": {
+          "path": "work/cohort_rerun/manuscript/ADE_val_00000857_low_migan.png",
+          "sha256_png": "46727942fccc8d086536c91c7b8fe9dd547cd8ac937060e7fcce8a6232ff05d0",
+          "sha256_decoded_pixels": "799b08401bcd333682a350660f6ba84ddaa7dd3efccb158ffa5f024bdd6951db",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 14,
+          "pixel_max": 247
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.21674884855747223,
+          "interior_mae": 0.23891790211200714,
+          "hole_mae": 0.23214401304721832,
+          "seam_jump_255": 56.17274475097656
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0,
+          "seam_jump_255": 0.0
+        },
+        "fresh_max_abs_uint8": 0,
+        "fresh_changed_channels": 0,
+        "fresh_score_delta_points": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0
+        }
+      }
+    },
+    "fresh_concealed_pixel_tests_max_abs_uint8": {
+      "gray": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "white": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "noise": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000857",
+    "placement": "high",
+    "x": 144,
+    "y": 144,
+    "hole_pixels": 9216,
+    "input_checks": {
+      "reference": {
+        "path": "provider_audit/figure2_rasters/ADE_val_00000857_high_reference.png",
+        "sha256_png": "188d75bb079554ba662a6b493f2d1c690883383bb051efc75da67d734f33199c",
+        "sha256_decoded_pixels": "1c821a9484e3861f17a8395d63cc65b806eab9dc11901936768a54a4baaa4f8c",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 12,
+        "pixel_max": 247
+      },
+      "zeroed_rgb": {
+        "path": "figure2_inputs/ADE_val_00000857_high_zeroed_rgb.png",
+        "sha256_png": "1db4da58dd0302d15a13c5ae14e63f492ccecf9dbcd59e76cd1ead81493bc441",
+        "sha256_decoded_pixels": "fc2121d26629c889085e9f7304d5472dab0ef60fabd69c621ecff21d50b86755",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 247
+      },
+      "lama_mask": {
+        "path": "figure2_inputs/ADE_val_00000857_high_lama_mask.png",
+        "sha256_png": "5156faf632816c6227140f744d5066d7885516de5207a089e41b69fd71347046",
+        "sha256_decoded_pixels": "980f3921959f77066b4f34ad558cddd9e61dfd011326424fe2b28c9f50745084",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      },
+      "migan_mask": {
+        "path": "figure2_inputs/ADE_val_00000857_high_migan_mask.png",
+        "sha256_png": "30ac391af0bdabbec0e177cbb92a96bce31f3c41a6ba18023b3d6d98b3c23373",
+        "sha256_decoded_pixels": "b9be0e78ec5581ce319a0d44ce31fcb50cd5189ac98400ac6ca40d60c5b03910",
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "uint8",
+        "pixel_min": 0,
+        "pixel_max": 255
+      }
+    },
+    "output_checks": {
+      "LaMa-Zoo": {
+        "raster": {
+          "path": "work/inference_validation/images/ADE_val_00000857_high_LaMa_provider_zero.png",
+          "sha256_png": "8795a2f55664c4b81175b65189cccb18b35716cf959743787f1c1a11b4042e8f",
+          "sha256_decoded_pixels": "17d4f01781ec0288c7fbddaa07bbe02659d6a919c6c0601026aca8cbd5f529f4",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 12,
+          "pixel_max": 247
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.012486075051128864,
+          "interior_mae": 0.014294525608420372,
+          "hole_mae": 0.01374194398522377,
+          "seam_jump_255": 1.9131944179534912
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0,
+          "seam_jump_255": 0.0
+        },
+        "fresh_max_abs_uint8": 1,
+        "fresh_changed_channels": 2,
+        "fresh_score_delta_points": {
+          "boundary_mae": 0.0,
+          "interior_mae": -4.069879651069641e-05,
+          "hole_mae": -2.8405338525772095e-05
+        }
+      },
+      "MI-GAN-zero-hard": {
+        "raster": {
+          "path": "work/cohort_rerun/manuscript/ADE_val_00000857_high_migan.png",
+          "sha256_png": "23537be0fcef206f3c3f1510da9d14d1a3152a02a54df03527c8f5d2e8038d90",
+          "sha256_decoded_pixels": "0514a9cce27da72a08fc8893885a85f722f54f0daf24ced057c936a6c217a01b",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "pixel_min": 11,
+          "pixel_max": 247
+        },
+        "visible_rgb_mismatches": 0,
+        "scores": {
+          "boundary_mae": 0.2576955258846283,
+          "interior_mae": 0.3458884656429291,
+          "hole_mae": 0.3189406096935272,
+          "seam_jump_255": 64.66580200195312
+        },
+        "score_delta_from_cohort_log": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0,
+          "seam_jump_255": 0.0
+        },
+        "fresh_max_abs_uint8": 0,
+        "fresh_changed_channels": 0,
+        "fresh_score_delta_points": {
+          "boundary_mae": 0.0,
+          "interior_mae": 0.0,
+          "hole_mae": 0.0
+        }
+      }
+    },
+    "fresh_concealed_pixel_tests_max_abs_uint8": {
+      "gray": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "white": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      },
+      "noise": {
+        "LaMa-Zoo": 0,
+        "MI-GAN-zero-hard": 0
+      }
+    }
+  }
+]

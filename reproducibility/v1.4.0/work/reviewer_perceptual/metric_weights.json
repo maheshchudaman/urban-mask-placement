@@ -1,0 +1,15 @@
+{
+  "metric": "Official lpips 0.1.4, metric version 0.1, AlexNet, spatial=False, eval mode, CPU float32",
+  "runtime": {"torch": "2.15.0", "torchvision": "0.29.2", "intra_threads": 2},
+  "trunk": {
+    "filename": "alexnet-owt-7be5be79.pth",
+    "url": "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth",
+    "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+  },
+  "calibration": {
+    "filename": "lpips/weights/v0.1/alex.pth",
+    "distribution": "lpips==0.1.4",
+    "sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+  },
+  "inpainting_runtime": "ONNX Runtime 1.31.1 CPU, 2 intra-op threads and 1 inter-op thread per engine"
+}

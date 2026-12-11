@@ -1,0 +1,9 @@
+Dataset and model,Contrast type,Guided change,Random change,Guided − random
+ADE20K · LaMa,Signed,1.11,0.26,0.85 (0.19 to 1.59)
+ADE20K · LaMa,Magnitude,1.30,1.36,−0.05 (−0.59 to 0.57)
+ADE20K · MI-GAN,Signed,−1.50,−1.01,−0.49 (−1.84 to 0.87)
+ADE20K · MI-GAN,Magnitude,3.91,3.39,0.52 (−0.35 to 1.37)
+CamVid · LaMa,Signed,0.65,0.09,0.56 (−0.07 to 1.15)
+CamVid · LaMa,Magnitude,1.46,1.13,0.33 (−0.19 to 0.86)
+CamVid · MI-GAN,Signed,−1.11,−1.69,0.57 (−1.17 to 2.46)
+CamVid · MI-GAN,Magnitude,4.27,4.10,0.17 (−0.82 to 1.18)

@@ -1,0 +1,7 @@
+Cohort,Model,Low,High,Change,95% interval
+Primary,LaMa,5.01,7.43,2.42,1.97 to 2.88
+Primary,MI-GAN,20.37,19.37,−1.00,−2.51 to 0.44
+Held out,LaMa,5.35,7.74,2.39,1.90 to 2.87
+Held out,MI-GAN,20.68,19.71,−0.97,−2.20 to 0.22
+All eligible,LaMa,5.19,7.60,2.40,2.06 to 2.74
+All eligible,MI-GAN,20.53,19.55,−0.98,−1.95 to −0.08

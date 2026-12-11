@@ -1,0 +1,246 @@
+[
+  {
+    "image": "ADE_val_00000857",
+    "placement": "low",
+    "results": {
+      "archived": {
+        "boundary_mae": 0.3356037437915802,
+        "interior_mae": 0.29565319418907166,
+        "hole_mae": 0.3078603148460388,
+        "seam_jump_255": 75.78993225097656,
+        "diff_vs_archived": {
+          "mae_255": 0.0,
+          "maximum_255": 0,
+          "pixels_changed": 0
+        }
+      },
+      "mask_only": {
+        "boundary_mae": 0.0542367659509182,
+        "interior_mae": 0.09768505394458771,
+        "hole_mae": 0.0844091922044754,
+        "seam_jump_255": 5.642361164093018,
+        "diff_vs_archived": {
+          "mae_255": 72.50209780092592,
+          "maximum_255": 172,
+          "pixels_changed": 9216
+        }
+      },
+      "unfilled_with_nearest": {
+        "boundary_mae": 0.051008712500333786,
+        "interior_mae": 0.10035417228937149,
+        "hole_mae": 0.08527640253305435,
+        "seam_jump_255": 6.739583492279053,
+        "diff_vs_archived": {
+          "mae_255": 72.15205439814815,
+          "maximum_255": 171,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing": {
+        "boundary_mae": 0.05427946895360947,
+        "interior_mae": 0.09770098328590393,
+        "hole_mae": 0.08443330228328705,
+        "seam_jump_255": 5.658854007720947,
+        "diff_vs_archived": {
+          "mae_255": 72.45616319444444,
+          "maximum_255": 172,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing_and_alignment": {
+        "boundary_mae": 0.054170846939086914,
+        "interior_mae": 0.0978582501411438,
+        "hole_mae": 0.08450932800769806,
+        "seam_jump_255": 5.557291507720947,
+        "diff_vs_archived": {
+          "mae_255": 72.46180555555556,
+          "maximum_255": 172,
+          "pixels_changed": 9216
+        }
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000857",
+    "placement": "high",
+    "results": {
+      "archived": {
+        "boundary_mae": 0.38984373211860657,
+        "interior_mae": 0.40844935178756714,
+        "hole_mae": 0.40276432037353516,
+        "seam_jump_255": 89.2265625,
+        "diff_vs_archived": {
+          "mae_255": 0.0,
+          "maximum_255": 0,
+          "pixels_changed": 0
+        }
+      },
+      "mask_only": {
+        "boundary_mae": 0.012516711838543415,
+        "interior_mae": 0.014177286997437477,
+        "hole_mae": 0.013669890351593494,
+        "seam_jump_255": 1.9505208730697632,
+        "diff_vs_archived": {
+          "mae_255": 102.74844473379629,
+          "maximum_255": 151,
+          "pixels_changed": 9216
+        }
+      },
+      "unfilled_with_nearest": {
+        "boundary_mae": 0.011854762211441994,
+        "interior_mae": 0.01479187048971653,
+        "hole_mae": 0.013894421048462391,
+        "seam_jump_255": 2.1857638359069824,
+        "diff_vs_archived": {
+          "mae_255": 102.04868344907408,
+          "maximum_255": 151,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing": {
+        "boundary_mae": 0.012451723217964172,
+        "interior_mae": 0.014192811213433743,
+        "hole_mae": 0.013660811819136143,
+        "seam_jump_255": 1.9227430820465088,
+        "diff_vs_archived": {
+          "mae_255": 102.6837745949074,
+          "maximum_255": 151,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing_and_alignment": {
+        "boundary_mae": 0.012486075051128864,
+        "interior_mae": 0.014294118620455265,
+        "hole_mae": 0.013741659931838512,
+        "seam_jump_255": 1.9131944179534912,
+        "diff_vs_archived": {
+          "mae_255": 102.65946903935185,
+          "maximum_255": 151,
+          "pixels_changed": 9216
+        }
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000787",
+    "placement": "low",
+    "results": {
+      "archived": {
+        "boundary_mae": 0.26647868752479553,
+        "interior_mae": 0.19509151577949524,
+        "hole_mae": 0.21690425276756287,
+        "seam_jump_255": 69.54947662353516,
+        "diff_vs_archived": {
+          "mae_255": 0.0,
+          "maximum_255": 0,
+          "pixels_changed": 0
+        }
+      },
+      "mask_only": {
+        "boundary_mae": 0.04608446732163429,
+        "interior_mae": 0.09885499626398087,
+        "hole_mae": 0.08273067325353622,
+        "seam_jump_255": 5.078125,
+        "diff_vs_archived": {
+          "mae_255": 57.61682581018518,
+          "maximum_255": 156,
+          "pixels_changed": 9216
+        }
+      },
+      "unfilled_with_nearest": {
+        "boundary_mae": 0.04115187004208565,
+        "interior_mae": 0.09219852834939957,
+        "hole_mae": 0.07660094648599625,
+        "seam_jump_255": 4.5078125,
+        "diff_vs_archived": {
+          "mae_255": 54.1099537037037,
+          "maximum_255": 158,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing": {
+        "boundary_mae": 0.04608400538563728,
+        "interior_mae": 0.09883926063776016,
+        "hole_mae": 0.0827196016907692,
+        "seam_jump_255": 5.089409828186035,
+        "diff_vs_archived": {
+          "mae_255": 57.57971643518518,
+          "maximum_255": 156,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing_and_alignment": {
+        "boundary_mae": 0.04617545008659363,
+        "interior_mae": 0.09908334165811539,
+        "hole_mae": 0.08291704207658768,
+        "seam_jump_255": 5.083333492279053,
+        "diff_vs_archived": {
+          "mae_255": 57.568576388888886,
+          "maximum_255": 156,
+          "pixels_changed": 9216
+        }
+      }
+    }
+  },
+  {
+    "image": "ADE_val_00000787",
+    "placement": "high",
+    "results": {
+      "archived": {
+        "boundary_mae": 0.1590658575296402,
+        "interior_mae": 0.09381618350744247,
+        "hole_mae": 0.11375358700752258,
+        "seam_jump_255": 45.984375,
+        "diff_vs_archived": {
+          "mae_255": 0.0,
+          "maximum_255": 0,
+          "pixels_changed": 0
+        }
+      },
+      "mask_only": {
+        "boundary_mae": 0.06992629170417786,
+        "interior_mae": 0.08134926855564117,
+        "hole_mae": 0.07785891741514206,
+        "seam_jump_255": 9.38368034362793,
+        "diff_vs_archived": {
+          "mae_255": 27.509693287037038,
+          "maximum_255": 193,
+          "pixels_changed": 9216
+        }
+      },
+      "unfilled_with_nearest": {
+        "boundary_mae": 0.06079777702689171,
+        "interior_mae": 0.08254370838403702,
+        "hole_mae": 0.07589913159608841,
+        "seam_jump_255": 9.56076431274414,
+        "diff_vs_archived": {
+          "mae_255": 29.19187644675926,
+          "maximum_255": 193,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing": {
+        "boundary_mae": 0.06985527276992798,
+        "interior_mae": 0.0813104659318924,
+        "hole_mae": 0.07781027257442474,
+        "seam_jump_255": 9.378472328186035,
+        "diff_vs_archived": {
+          "mae_255": 27.44122540509259,
+          "maximum_255": 193,
+          "pixels_changed": 9216
+        }
+      },
+      "zoo_preprocessing_and_alignment": {
+        "boundary_mae": 0.0702795460820198,
+        "interior_mae": 0.08148693293333054,
+        "hole_mae": 0.07806245237588882,
+        "seam_jump_255": 10.005208015441895,
+        "diff_vs_archived": {
+          "mae_255": 27.452727141203702,
+          "maximum_255": 193,
+          "pixels_changed": 9216
+        }
+      }
+    }
+  }
+]

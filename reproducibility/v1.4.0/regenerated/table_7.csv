@@ -1,0 +1,5 @@
+Dataset,Pairs,Checkpoint,Mean change,95% interval
+ADE20K,136,LaMa,1.90,1.49 to 2.32
+ADE20K,136,MI-GAN,−0.70,−1.78 to 0.40
+CamVid,64,LaMa,1.23,0.84 to 1.62
+CamVid,64,MI-GAN,−2.84,−4.35 to −1.33

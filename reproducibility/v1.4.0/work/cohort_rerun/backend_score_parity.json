@@ -1,0 +1,9 @@
+{
+  "score_overlap_masks": 74,
+  "max_mae_difference_points": {
+    "boundary_mae": 0.00013932585716247559,
+    "interior_mae": 0.0003471970558166504,
+    "hole_mae": 0.00023990869522094727
+  },
+  "max_seam_jump_difference_255": 0.0008678436279296875
+}

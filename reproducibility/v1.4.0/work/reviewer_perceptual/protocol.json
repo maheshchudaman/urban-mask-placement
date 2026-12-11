@@ -1,0 +1,11 @@
+{
+  "sample_seed": 5201957,
+  "bootstrap_seed": 5201958,
+  "bootstrap_replicates": 10000,
+  "sample": "Randomly sample 24 images without replacement from the combined original 272 ADE20K records. Sample four frames without replacement from each of the original four CamVid sequences. Use both original low and high placements and both corrected models. Sample sorted identifiers with NumPy PCG64 and freeze before scoring.",
+  "primary_crop": "128 x 128 RGB centered on the 96 x 96 hole, extending 16 pixels into observed context on all four sides. Coordinates are identical in original and reconstruction. No resizing, masking, or extra blending after cropping.",
+  "sensitivity_crop": "96 x 96 hole-only RGB with the same center. Derive from the 128 x 128 crop by trimming 16 pixels on each side.",
+  "primary_metric": "Learned Perceptual Image Patch Similarity v0.1, calibrated AlexNet with ImageNet features in eval mode, float32 CPU, RGB divided by 127.5 and shifted by -1, scalar spatial average. Lower is closer to the reference.",
+  "comparison": "Compute high-minus-low LPIPS and boundary MAE for each model and image, exact model preference signs at each placement, and Spearman correlation of paired changes. Ties excluded only from nonzero sign agreement denominators. Bootstrap images on ADE20K and two circular two-observation blocks within each of the four fixed CamVid sequences.",
+  "figure2": "Score all four already published Figure 2 corrected masks separately, regardless of panel inclusion. The panels were chosen for illustration."
+}

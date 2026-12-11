@@ -1,0 +1,5 @@
+Dataset,Arm,IoU,E / SE / S / SW,W / NW / N / NE
+ADE20K,Guided,0.403 (0.075 to 0.714),2 / 2 / 6 / 5,1 / 6 / 2 / 0
+ADE20K,Random,0.403 (0.075 to 0.714),4 / 5 / 2 / 3,1 / 5 / 3 / 1
+CamVid,Guided,0.471 (0.075 to 0.714),6 / 4 / 3 / 3,0 / 5 / 1 / 2
+CamVid,Random,0.471 (0.075 to 0.714),2 / 2 / 3 / 5,5 / 5 / 0 / 2

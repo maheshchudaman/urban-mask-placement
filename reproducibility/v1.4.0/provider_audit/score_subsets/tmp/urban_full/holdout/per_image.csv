@@ -1,0 +1,1 @@
+model,image,scene,placement,x,y,mask_side,valid_edges,transition_rate,boundary_mae,interior_mae,hole_mae

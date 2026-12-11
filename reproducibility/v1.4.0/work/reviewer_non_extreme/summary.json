@@ -1,0 +1,354 @@
+{
+  "images": 60,
+  "images_per_scene": 6,
+  "locations": 180,
+  "models": {
+    "LaMa": {
+      "signed_95": {
+        "middle_minus_lower": {
+          "boundary_mae": {
+            "mean": 0.8564057744418582,
+            "ci95": [
+              0.4315628465653087,
+              1.3479588056604068
+            ]
+          },
+          "interior_mae": {
+            "mean": 1.157493945211172,
+            "ci95": [
+              0.1734622553146134,
+              2.2065770688932385
+            ]
+          },
+          "hole_mae": {
+            "mean": 1.0654947922254603,
+            "ci95": [
+              0.31366067895820987,
+              1.8754163943231101
+            ]
+          }
+        },
+        "upper_minus_lower": {
+          "boundary_mae": {
+            "mean": 0.766674104767541,
+            "ci95": [
+              0.19071010849438608,
+              1.3176374138953784
+            ]
+          },
+          "interior_mae": {
+            "mean": 0.5162465401614705,
+            "ci95": [
+              -0.8946115208867316,
+              1.8058988481061524
+            ]
+          },
+          "hole_mae": {
+            "mean": 0.5927660859500369,
+            "ci95": [
+              -0.5162595190340653,
+              1.6135379893627635
+            ]
+          }
+        },
+        "upper_minus_middle": {
+          "boundary_mae": {
+            "mean": -0.08973166967431705,
+            "ci95": [
+              -0.6067677610941852,
+              0.4084204694178576
+            ]
+          },
+          "interior_mae": {
+            "mean": -0.6412474050497016,
+            "ci95": [
+              -2.101528022515898,
+              0.7092321219388392
+            ]
+          },
+          "hole_mae": {
+            "mean": -0.47272870627542335,
+            "ci95": [
+              -1.6065949777451654,
+              0.5713482148324447
+            ]
+          }
+        }
+      },
+      "magnitude_ge_1": {
+        "mean": 58.33333333333332,
+        "ci95": [
+          51.1111111111111,
+          64.99999999999999
+        ]
+      },
+      "magnitude_ge_2": {
+        "mean": 32.22222222222222,
+        "ci95": [
+          25.000000000000004,
+          39.44444444444443
+        ]
+      },
+      "any_ge_1": {
+        "mean": 86.66666666666667,
+        "ci95": [
+          78.33333333333333,
+          95.0
+        ]
+      },
+      "adjacent_mean_absolute": {
+        "mean": 1.5569297154434025,
+        "ci95": [
+          1.2993695768139637,
+          1.8520823507375703
+        ]
+      },
+      "pairs_ge_1": 105,
+      "pairs_ge_2": 58,
+      "images_any_ge_1": 52,
+      "positive_upper_minus_lower": 39,
+      "by_scene": [
+        {
+          "scene": "airport_terminal",
+          "n": 6,
+          "mean_upper_minus_lower": -0.20123116361598173,
+          "pairs_ge_1": 11
+        },
+        {
+          "scene": "beach",
+          "n": 6,
+          "mean_upper_minus_lower": -0.7225518735746542,
+          "pairs_ge_1": 12
+        },
+        {
+          "scene": "bedroom",
+          "n": 6,
+          "mean_upper_minus_lower": 0.22280877456068993,
+          "pairs_ge_1": 11
+        },
+        {
+          "scene": "broadleaf",
+          "n": 6,
+          "mean_upper_minus_lower": -0.41638854891061783,
+          "pairs_ge_1": 7
+        },
+        {
+          "scene": "conference_room",
+          "n": 6,
+          "mean_upper_minus_lower": 0.5336839705705643,
+          "pairs_ge_1": 12
+        },
+        {
+          "scene": "kitchen",
+          "n": 6,
+          "mean_upper_minus_lower": -0.03401050344109535,
+          "pairs_ge_1": 9
+        },
+        {
+          "scene": "living_room",
+          "n": 6,
+          "mean_upper_minus_lower": 3.308344384034475,
+          "pairs_ge_1": 13
+        },
+        {
+          "scene": "mountain",
+          "n": 6,
+          "mean_upper_minus_lower": 0.7709989013771216,
+          "pairs_ge_1": 9
+        },
+        {
+          "scene": "mountain_snowy",
+          "n": 6,
+          "mean_upper_minus_lower": 2.579432384421428,
+          "pairs_ge_1": 11
+        },
+        {
+          "scene": "park",
+          "n": 6,
+          "mean_upper_minus_lower": 1.6256547222534816,
+          "pairs_ge_1": 10
+        }
+      ]
+    },
+    "MI-GAN": {
+      "signed_95": {
+        "middle_minus_lower": {
+          "boundary_mae": {
+            "mean": -1.2293716209630172,
+            "ci95": [
+              -2.9549167046012976,
+              0.4847605478328961
+            ]
+          },
+          "interior_mae": {
+            "mean": -0.3674299518267314,
+            "ci95": [
+              -2.9621174425507584,
+              2.225214815077682
+            ]
+          },
+          "hole_mae": {
+            "mean": -0.6308007426559925,
+            "ci95": [
+              -2.827655178805192,
+              1.5573601913638409
+            ]
+          }
+        },
+        "upper_minus_lower": {
+          "boundary_mae": {
+            "mean": -1.538861400137345,
+            "ci95": [
+              -3.254829343253126,
+              0.10637905386586972
+            ]
+          },
+          "interior_mae": {
+            "mean": -1.1979993619024754,
+            "ci95": [
+              -3.3227054768552384,
+              0.8189453152008341
+            ]
+          },
+          "hole_mae": {
+            "mean": -1.3021511708696683,
+            "ci95": [
+              -3.1401346108565726,
+              0.46545364862928695
+            ]
+          }
+        },
+        "upper_minus_middle": {
+          "boundary_mae": {
+            "mean": -0.30948977917432785,
+            "ci95": [
+              -1.9921087371185422,
+              1.3099149391055107
+            ]
+          },
+          "interior_mae": {
+            "mean": -0.830569410075744,
+            "ci95": [
+              -3.3863969839488464,
+              1.6169549180194733
+            ]
+          },
+          "hole_mae": {
+            "mean": -0.6713504282136759,
+            "ci95": [
+              -2.8741035286026695,
+              1.4256096688720086
+            ]
+          }
+        }
+      },
+      "magnitude_ge_1": {
+        "mean": 83.8888888888889,
+        "ci95": [
+          78.33333333333333,
+          89.44444444444444
+        ]
+      },
+      "magnitude_ge_2": {
+        "mean": 70.55555555555556,
+        "ci95": [
+          62.777777777777764,
+          78.33333333333333
+        ]
+      },
+      "any_ge_1": {
+        "mean": 96.66666666666667,
+        "ci95": [
+          91.66666666666667,
+          100.0
+        ]
+      },
+      "adjacent_mean_absolute": {
+        "mean": 5.299404247974356,
+        "ci95": [
+          4.413644939117755,
+          6.3093322068452835
+        ]
+      },
+      "pairs_ge_1": 151,
+      "pairs_ge_2": 127,
+      "images_any_ge_1": 58,
+      "positive_upper_minus_lower": 25,
+      "by_scene": [
+        {
+          "scene": "airport_terminal",
+          "n": 6,
+          "mean_upper_minus_lower": -0.6258519987265269,
+          "pairs_ge_1": 15
+        },
+        {
+          "scene": "beach",
+          "n": 6,
+          "mean_upper_minus_lower": 1.8139335016409557,
+          "pairs_ge_1": 13
+        },
+        {
+          "scene": "bedroom",
+          "n": 6,
+          "mean_upper_minus_lower": -5.065839737653732,
+          "pairs_ge_1": 17
+        },
+        {
+          "scene": "broadleaf",
+          "n": 6,
+          "mean_upper_minus_lower": -1.9821524620056152,
+          "pairs_ge_1": 14
+        },
+        {
+          "scene": "conference_room",
+          "n": 6,
+          "mean_upper_minus_lower": -0.8520943423112234,
+          "pairs_ge_1": 14
+        },
+        {
+          "scene": "kitchen",
+          "n": 6,
+          "mean_upper_minus_lower": -6.2438170115153,
+          "pairs_ge_1": 17
+        },
+        {
+          "scene": "living_room",
+          "n": 6,
+          "mean_upper_minus_lower": -0.9809107830127081,
+          "pairs_ge_1": 16
+        },
+        {
+          "scene": "mountain",
+          "n": 6,
+          "mean_upper_minus_lower": 0.31525418162345886,
+          "pairs_ge_1": 14
+        },
+        {
+          "scene": "mountain_snowy",
+          "n": 6,
+          "mean_upper_minus_lower": 1.1610123639305432,
+          "pairs_ge_1": 17
+        },
+        {
+          "scene": "park",
+          "n": 6,
+          "mean_upper_minus_lower": -2.9281477133433023,
+          "pairs_ge_1": 14
+        }
+      ]
+    }
+  },
+  "runtime": [
+    "1.31.1"
+  ],
+  "sample_pair_count": 180,
+  "upper_minus_lower_transition_median_pp": 1.30378318102698,
+  "upper_minus_lower_transition_mean_pp": 2.689353256838459,
+  "upper_minus_lower_gap_under_3pp": 48,
+  "any_transition_tie": 18,
+  "three_way_transition_tie": 6,
+  "three_placement_rank_reversals": 0,
+  "lama_wins_by_placement": 180,
+  "migan_wins_by_placement": 0,
+  "model_ties_by_placement": 0
+}

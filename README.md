@@ -1,5 +1,9 @@
 # Equal Area Mask Placement in Urban Image Inpainting
 
+**Revised IJIES manuscript:** use the [v1.4.0 implementation and reproduction guide](reproducibility/v1.4.0/README.md). It includes the corrected provider pipelines, frozen evaluation records, held-out comparisons, and commands to regenerate the revised tables.
+
+## Archived v0.2.0 workflow
+
 Reproduction package v0.2.0 for the expanded manuscript. The 128-image
 primary run and disjoint 144-image holdout share ADE20K's validation split.
 An exploratory gray-fill run repeats 16 primary image pairs. Each image
